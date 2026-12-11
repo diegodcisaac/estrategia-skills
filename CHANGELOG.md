@@ -1,0 +1,21 @@
+# Histórico de versões
+
+## 0.2.0
+
+- Nova skill `tension-mining`: mineração de tensões em material bruto, com dez movimentos, hierarquia de evidência, bateria de seis testes e modo de desenho de pesquisa
+- O pacote passa a ter quatro etapas. Os arquivos padrão mudaram de nome: a leitura cultural da `trend-spotting` agora é `02-leitura-cultural.md`, o inventário da `tension-mining` é `03-tensoes.md` e a saída da `four-points` é `04-four-points.md`
+- A `trend-spotting` continua com os dois modos. O próximo passo sugerido por ela passa a ser a `tension-mining`, e a `four-points` aceita as duas entradas
+- Exemplo da Quintal com quatro documentos
+- `tension-mining` e `trend-spotting` também em repositório próprio, gerados a partir deste pacote
+
+## 0.1.0
+
+Primeira versão.
+
+- `problem-framing`: enquadramento do problema em cinco fases, com três testes de fechamento e dois modos de uso
+- `trend-spotting`: modo tensão cultural (seis passos, cinco critérios, três testes de armadilha) e modo varredura (STEEP, PESTEL, TAPESTRY)
+- `four-points`: geração e crítica de Four Points, com porta de entrada por evidência, bateria de seis testes e narrativa da estratégia
+- Exemplo completo com a marca fictícia Quintal, uma saída por skill
+- Instalação como plugin do Claude Code, por `npx skills` ou por cópia manual
+- Caso de referência Sriracha, de Natalie Brinkman, na `four-points`, com crédito e análise própria
+- Revisão antes da publicação: créditos conferidos contra as fontes, exemplo da Quintal alinhado às regras das próprias skills
