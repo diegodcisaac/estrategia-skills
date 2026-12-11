@@ -1,8 +1,10 @@
 # Estratégia Skills
 
-**From a crooked brief to an insight only your brand can sign, in four steps, with the evidence in plain sight.**
+**From a crooked brief to an insight only your brand can sign, with the evidence in plain sight at every step.**
 
 Four skills for AI agents (Claude Code, Claude, and others that support the [Agent Skills](https://agentskills.io) format), made for communication strategists and planners.
+
+A skill is a folder of instructions that the agent reads when the subject calls for it, and that teaches it a working method.
 
 [Versão em português](README.md)
 
@@ -10,7 +12,7 @@ Four skills for AI agents (Claude Code, Claude, and others that support the [Age
 
 ## What this package does
 
-Most requests arrive with the solution already chosen: "we need an awareness campaign". These skills hold the work before execution and do four things, in order:
+Requests often arrive with the solution already chosen: "we need an awareness campaign". With these skills, the agent does the work that comes before execution, in this order:
 
 ```
      brief or request
@@ -33,7 +35,7 @@ Most requests arrive with the solution already chosen: "we need an awareness cam
 └──────────────────┘
 ```
 
-Each skill works on its own. Together, each one reads the documents produced by the previous ones. The cultural reading is the step most often skipped: when research about the audience already exists, you can go from the problem straight to mining.
+Each skill works on its own. Together, each one reads the documents produced by the previous ones. The cultural reading is the step you can skip: when research about the audience already exists, the work goes from the problem straight to `tension-mining`.
 
 ### Two skills deal with tension. Which one?
 
@@ -41,8 +43,8 @@ Each skill works on its own. Together, each one reads the documents produced by 
 |---|---|---|
 | Starts from | The category and the culture, seen from outside | The project's material: interviews, data, reviews, reports |
 | Question | What contradiction do people live that the category ignores? Does the brand have a right to that territory? | Which tensions does this material support, and how much does each weigh in the decision? |
-| Output | Cultural tensions in the form "X, but Y", tested against five criteria and three traps | A ranked inventory, with evidence, weight and axis for each tension |
-| Also does | Trend scanning (STEEP, PESTEL, TAPESTRY) | A set of research prompts, when there is no material yet |
+| Output | Cultural tensions in the form "X, but Y", tested against five criteria and three traps | An inventory ordered by weight, with the evidence, the weight and the core word of each tension |
+| Also does | Trend scanning (with the STEEP, PESTEL or TAPESTRY environment analysis frameworks) | A set of research prompts, when there is no material yet |
 
 Used together, the first feeds the second: a cultural tension enters the mining as a candidate and only gains decision weight when data shows it changing choices inside the category.
 
@@ -52,7 +54,7 @@ Used together, the first feeds the second: a cultural tension enters the mining 
 |---|---|---|
 | [`problem-framing`](skills/problem-framing/SKILL.md) | Framing the problem before any execution. It classifies the request, digs to the cause, writes the definition, and only closes when it passes three tests | A framing document with the definition, the prioritized goal, hypotheses and next step |
 | [`trend-spotting`](skills/trend-spotting/SKILL.md) | Reading the culture around the brand. In tension mode, it reaches contradictions in the form "X, but Y", with evidence. In scanning mode, it maps trends with STEEP, PESTEL or TAPESTRY | A cultural reading with approved and discarded tensions, or a trend report |
-| [`tension-mining`](skills/tension-mining/SKILL.md) | Extracting tensions from raw material: research, transcripts, reviews, behavioral data. Ten mining moves, weight set by the best evidence, and six tests per tension. With no material, it designs the research | A ranked inventory of tensions, brand assets found along the way, discards with reasons, or a set of research prompts |
+| [`tension-mining`](skills/tension-mining/SKILL.md) | Extracting tensions from raw material: research, transcripts, reviews, behavioral data. Ten mining moves, weight set by the best evidence, and six tests per tension. With no material, it designs the research | An inventory of tensions ordered by weight, facts unique to the brand found in the material, discards with reasons, or a set of research prompts |
 | [`four-points`](skills/four-points/SKILL.md) | Turning a tension into a strategic proposition with Mark Pollard's Four Points framework. It refuses to generate without evidence and runs six visible tests | An approved Four Points, discards with reasons, and a one-page strategy narrative |
 
 ## See it working
@@ -134,8 +136,8 @@ To work in sequence, keep the documents in the same folder with the default name
 
 - **They do not invent evidence.** Without data, a quote or an observed behavior, `four-points` refuses to generate and says what is missing. `tension-mining` does not mine without raw material and lowers the weight of any tension that has no decision data. Without a search tool, `trend-spotting` works with the material you provide and marks the rest as hypothesis.
 - **They do not write campaigns.** No taglines, copy or creative work. The package stops at strategy.
-- **They are not in a hurry.** `problem-framing` slows the conversation on purpose and goes back if the definition is loose. If your problem is already well defined, it says so and steps aside.
-- **They do not replace research.** They organize and test the reasoning. What comes out depends on what goes in.
+- **They do not rush the problem definition.** `problem-framing` slows the conversation on purpose and goes back if the definition is loose. If your problem is already well defined, it says so and stops.
+- **They do not replace research.** They organize and test the reasoning, and the result depends on the quality of the material you provide.
 - **They do not run the next step on their own.** Each one suggests the next step and waits for you to decide.
 
 ## Each skill in its own repository
@@ -157,7 +159,7 @@ Fixes and suggestions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Versi
 
 ## Author
 
-Made by [Diego Isaac](https://github.com/diegodcisaac), communication strategist. These skills came out of daily use in real work and were rewritten to serve anyone in the field.
+Made by [Diego Isaac](https://github.com/diegodcisaac), communication strategist. These skills came out of daily use at work and were rewritten to serve anyone in the field.
 
 ## License
 

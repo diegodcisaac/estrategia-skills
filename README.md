@@ -1,14 +1,16 @@
 # Estratégia Skills
 
-**Do briefing torto ao insight que só a sua marca assina, em quatro etapas e com a evidência à vista.**
+**Do briefing torto ao insight que só a sua marca assina, com a evidência à vista em cada etapa.**
 
 Quatro skills para agentes de IA (Claude Code, Claude e outros compatíveis com o formato [Agent Skills](https://agentskills.io)) feitas para quem trabalha com estratégia e planejamento de comunicação. Em português.
+
+Uma skill é uma pasta de instruções que o agente lê quando o assunto pede, e que ensina a ele um método de trabalho.
 
 [English version](README.en.md)
 
 ## O que este pacote faz
 
-A maior parte dos pedidos chega com a solução já escolhida: "precisamos de uma campanha de awareness". Estas skills seguram o trabalho antes da execução e fazem quatro coisas, em ordem:
+É comum o pedido chegar com a solução já escolhida: "precisamos de uma campanha de awareness". Com estas skills, o agente faz o trabalho que vem antes da execução, nesta ordem:
 
 ```
   briefing ou demanda
@@ -31,7 +33,7 @@ A maior parte dos pedidos chega com a solução já escolhida: "precisamos de um
 └──────────────────┘
 ```
 
-Cada skill funciona sozinha. Juntas, cada uma lê os documentos das anteriores. A leitura cultural é a etapa que mais se pula: quando já existe pesquisa sobre o público, dá para ir do problema direto à mineração.
+Cada skill funciona sozinha. Juntas, cada uma lê os documentos das anteriores. A leitura cultural é a etapa que dá para pular: quando já existe pesquisa sobre o público, o trabalho vai do problema direto à `tension-mining`.
 
 ### Duas skills falam de tensão. Qual usar?
 
@@ -39,8 +41,8 @@ Cada skill funciona sozinha. Juntas, cada uma lê os documentos das anteriores. 
 |---|---|---|
 | Parte de | A categoria e a cultura, olhadas de fora | O material do projeto: entrevistas, dados, avaliações, relatórios |
 | Pergunta | Que contradição o público vive e a categoria ignora? A marca tem direito a esse território? | Que tensões este material sustenta, e quanto cada uma pesa na decisão? |
-| Entrega | Tensões culturais no formato "X, mas Y", testadas em cinco critérios e três armadilhas | Inventário ranqueado, com evidência, peso e eixo de cada tensão |
-| Também faz | Varredura de tendências (STEEP, PESTEL, TAPESTRY) | Roteiro de prompts de pesquisa, quando ainda não há material |
+| Entrega | Tensões culturais no formato "X, mas Y", testadas em cinco critérios e três armadilhas | Inventário em ordem de peso, com a evidência, o peso e a palavra central de cada tensão |
+| Também faz | Varredura de tendências (com os roteiros de análise de ambiente STEEP, PESTEL ou TAPESTRY) | Roteiro de prompts de pesquisa, quando ainda não há material |
 
 Usadas juntas, a primeira alimenta a segunda: a tensão cultural entra na mineração como candidata e só ganha peso de decisão quando um dado mostra que ela muda escolha dentro da categoria.
 
@@ -50,7 +52,7 @@ Usadas juntas, a primeira alimenta a segunda: a tensão cultural entra na minera
 |---|---|---|
 | [`problem-framing`](skills/problem-framing/SKILL.md) | Enquadrar o problema antes de qualquer execução. Classifica a demanda, desce até a causa, escreve a definição e só fecha quando ela passa em três testes | Documento de enquadramento com definição, objetivo priorizado, hipóteses e próximo passo |
 | [`trend-spotting`](skills/trend-spotting/SKILL.md) | Ler a cultura ao redor da marca. No modo tensão, chega a contradições no formato "X, mas Y" com evidência. No modo varredura, mapeia tendências com STEEP, PESTEL ou TAPESTRY | Leitura cultural com tensões aprovadas e descartadas, ou relatório de tendências |
-| [`tension-mining`](skills/tension-mining/SKILL.md) | Extrair tensões de material bruto: pesquisas, transcrições, avaliações, dados de comportamento. Dez movimentos de mineração, peso pela melhor evidência e seis testes por tensão. Sem material, desenha a pesquisa | Inventário ranqueado de tensões, lastro da marca, descartes com motivo, ou roteiro de prompts de pesquisa |
+| [`tension-mining`](skills/tension-mining/SKILL.md) | Extrair tensões de material bruto: pesquisas, transcrições, avaliações, dados de comportamento. Dez movimentos de mineração, peso pela melhor evidência e seis testes por tensão. Sem material, desenha a pesquisa | Inventário de tensões em ordem de peso, fatos exclusivos da marca achados no material, descartes com motivo, ou roteiro de prompts de pesquisa |
 | [`four-points`](skills/four-points/SKILL.md) | Transformar tensão em proposição estratégica no framework Four Points, de Mark Pollard. Recusa gerar sem evidência e roda seis testes visíveis | Four Points aprovado, descartes com motivo e narrativa da estratégia em uma página |
 
 ## Veja funcionando
@@ -132,8 +134,8 @@ Para o trabalho em sequência, mantenha os documentos na mesma pasta com os nome
 
 - **Não inventam evidência.** Sem dado, fala ou comportamento observado, a `four-points` recusa gerar e diz o que falta. A `tension-mining` não minera sem matéria-prima e rebaixa o peso de toda tensão que não tem dado de decisão. Sem ferramenta de busca, a `trend-spotting` trabalha com o material que você der e marca o resto como hipótese.
 - **Não escrevem campanha.** Nada de tagline, texto publicitário ou peça. O pacote para na estratégia.
-- **Não têm pressa.** A `problem-framing` atrasa a conversa de propósito e volta atrás se a definição estiver frouxa. Se o seu problema já está bem definido, ela avisa e sai da frente.
-- **Não substituem pesquisa.** Elas organizam e testam o raciocínio. A qualidade do que sai depende do que entra.
+- **Não apressam a definição do problema.** A `problem-framing` atrasa a conversa de propósito e volta atrás se a definição estiver frouxa. Se o seu problema já está bem definido, ela avisa e para.
+- **Não substituem pesquisa.** Elas organizam e testam o raciocínio, e o resultado depende da qualidade do material que você entrega.
 - **Não executam a etapa seguinte sozinhas.** Cada uma sugere o próximo passo e espera você decidir.
 
 ## Cada skill em repositório próprio
@@ -155,7 +157,7 @@ Correções e sugestões são bem-vindas. Veja [CONTRIBUTING.md](CONTRIBUTING.md
 
 ## Autor
 
-Feito por [Diego Isaac](https://github.com/diegodcisaac), estrategista de comunicação. Estas skills saíram do uso diário em trabalho real e foram reescritas para servir a qualquer pessoa da área.
+Feito por [Diego Isaac](https://github.com/diegodcisaac), estrategista de comunicação. Estas skills saíram do uso diário no trabalho e foram reescritas para servir a qualquer pessoa da área.
 
 ## Licença
 
