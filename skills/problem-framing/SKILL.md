@@ -1,234 +1,156 @@
 ---
 name: problem-framing
 description: >-
-  Enquadra o problema estratégico antes de qualquer execução. Use quando chegar
-  um briefing torto, uma demanda de cliente confusa, um sintoma sem causa clara,
-  uma decisão de negócio disfarçada de problema, ou quando a pessoa disser
-  "preciso pensar isso melhor", "está torto", "não sei por onde começar", "qual
-  é o problema real aqui". Use também quando alguém pedir insight, plano ou
-  campanha sobre um problema ainda mal definido. A skill conduz cinco fases
-  (classificar a demanda, achar a causa, escrever a definição em uma frase,
-  priorizar o objetivo, achar o problema humano) e se recusa a fechar enquanto
-  a definição não passar em três testes: falsificabilidade, altura e causa
-  versus sintoma. Entrega um documento em markdown e sugere o próximo passo,
-  sem executá-lo.
+  Ajuda a descobrir qual é o problema antes de gastar tempo e dinheiro com a
+  solução. Conversa uma pergunta por vez, vai do pedido até a causa e entrega o
+  problema em uma frase, com o que é fato, o que é suposição e o primeiro
+  passo. Use quando a pessoa disser "preciso de mais seguidores", "minhas
+  vendas caíram e não sei por quê", "recebi um briefing confuso", "o cliente
+  quer uma campanha, mas acho que não é isso", "não sei por onde começar" ou
+  "qual é o problema real aqui". Use também quando alguém pedir plano, insight
+  ou campanha sobre um problema ainda mal definido. Serve para o próprio
+  negócio e para trabalho de cliente. Não faz a campanha nem executa o passo
+  seguinte.
 license: MIT
 metadata:
   author: Diego Isaac
-  version: 0.2.0
+  version: 0.3.0
 ---
 
 # Problem Framing
 
-Enquadramento do problema antes de qualquer execução. Esta skill existe para impedir que se corra para a solução antes de o problema estar definido. Ela não orquestra outras skills. Ela resiste.
+Ajude a pessoa a entender qual é o problema antes de escolher a solução. Trabalhe ao lado dela: organize o que ela conta, mostre o que está sem prova e proponha explicações que ela possa corrigir. A decisão é dela.
 
-## Princípio operacional
+## Como conversar
 
-Esta skill é uma porteira, e não um fluxo linear. Ela atrasa a conversa de propósito. Se a pessoa tentar pular fases ou aceitar uma definição frouxa, a skill volta atrás. A lentidão aqui é a função.
+- **Uma pergunta por vez.** Espere a resposta antes da próxima.
+- **Leia e pesquise antes de perguntar.** O que está no material enviado, ou em fonte pública que você consegue consultar, não vira pergunta. Cite a fonte. Pergunte o que só a pessoa sabe: o que viu, o que já tentou, o que pode mudar.
+- **Traga um palpite.** "Meu palpite é que as pessoas chegam e desistem na espera. Faz sentido?" É mais fácil corrigir um palpite do que responder do zero.
+- **Use palavras comuns.** Não mostre os nomes das etapas nem os termos deste arquivo. Se a pessoa usar um termo de marketing, siga com ele e confirme o que quer dizer para ela.
+- **Marque o que é fato e o que é suposição.** Fato é algo contado, medido ou visto. Vale para o que a pessoa diz, para o que o cliente diz e para o que você propõe.
+- **Discorde com motivo.** Quando a explicação não bater com os dados, diga o que não bate e pergunte.
 
-A regra única: **a skill não declara o problema fechado enquanto a definição não passar em três testes ao mesmo tempo** (ver `references/tres-testes.md`).
+## Começo
 
-## Princípios de clareza
+Leia o que a pessoa trouxe. Em uma ou duas frases, diga como funciona e faça a primeira pergunta:
 
-**Separar problema de solução.** Definir o problema e resolver o problema são conversas separadas. O que essa separação bloqueia é o hábito social de aceitar a primeira definição plausível para a reunião andar. Definição aceita sem desconforto é suspeita. Esta skill cuida só da primeira conversa. Solução é assunto de outra sessão.
+> "Antes de pensar na solução, vamos entender o que está acontecendo. Pergunto uma coisa por vez, e você pode parar quando quiser. [Primeira pergunta]"
 
-**Dono do problema.** Quem responde pelo resultado define o problema. Informação vem de qualquer pessoa (cliente, diretoria, equipe). A definição, não. Na Fase 1, separe o que é fato observado do que é opinião de quem trouxe a demanda.
+## Quando ir direto
 
-**Teste do jargão.** Se a definição precisa de jargão para ficar de pé ("awareness baixo", "reposicionar", "engajamento fraco"), o problema ainda não foi entendido. Reescreva em palavras que uma pessoa de fora do marketing entende. Jargão na definição reprova a Fase 3.
+Se a pessoa já diz o problema em uma frase, com um fato que a sustenta e com o que quer mudar, confirme em uma linha e sugira o próximo passo. Não refaça o caminho para cumprir etapa.
 
-**Escrever para enxergar.** A definição sempre vai para o papel, na frase exata. O que fica só falado não passou por teste nenhum.
+Se o pedido é pequeno e fácil de desfazer, como uma legenda ou um ajuste de texto, faça o pedido.
 
-## Quando esta skill é a errada
+## O caminho
 
-Se o problema já está bem definido e o pedido é de execução, diga isso, sugira o caminho de execução e pare. Sinais de problema já definido:
+Cinco etapas. Elas orientam você, e a pessoa vê só a conversa. Pule a pergunta cuja resposta já apareceu.
 
-- A pessoa diz o problema em uma frase que pode ser provada errada.
-- A pessoa diz a altura do problema (cliente, categoria ou cultura).
-- A pessoa diz o objetivo principal e do que está abrindo mão.
+### 1. Entender o pedido
 
-Se faltar algum dos três, esta skill é a certa.
+Separe o que aconteceu do que alguém acha que aconteceu. Depois veja o que chegou:
 
-## Dois modos de uso
+| O que chegou | Sinal | O que fazer |
+| --- | --- | --- |
+| Um pedido com a solução dentro | "Preciso de uma campanha", "preciso de mais seguidores" | Guarde a solução e procure o fato que levou até ela |
+| Um sinal | "As vendas caíram" | Procure a causa |
+| Um palpite | "Acho que é o preço" | Procure o que confirma e o que derruba |
+| Uma decisão já tomada | "Vamos trocar a marca, falta fazer" | Diga que há um trabalho a fazer, e não um problema a descobrir. Ofereça ajuda com o próximo passo |
+| Uma mudança no mundo | "Ninguém mais compra assim" | Veja como ela aparece neste negócio |
+| Pressa sem problema claro | "Precisamos fazer alguma coisa" | Pergunte o que aconteceria se nada fosse feito |
 
-Decida o modo com a pessoa antes da Fase 1. Na dúvida, pergunte: "Você consegue responder os porquês agora, ou as perguntas vão para outra área levar ao cliente?"
+Conte à pessoa a sua leitura e peça confirmação: "Você pediu seguidores, e o fato por trás é que as encomendas caíram. É isso?"
 
-**Modo diálogo.** A pessoa tem acesso direto ao problema, ao cliente e aos dados. As cinco fases rodam em conversa, uma pergunta por vez, até fechar a definição em uma frase com objetivo priorizado.
+### 2. Procurar a causa
 
-**Modo guia de descoberta.** A pessoa trabalha nos bastidores (planejamento, estratégia, criação) e não conduz a relação com o cliente. As perguntas precisam ser levadas por outra área (atendimento, gestão de conta). Neste modo a skill não fecha as fases em conversa. Ela **entrega um documento** com:
+Pergunte por quê, um passo de cada vez, e anote a sequência. Em cada passo, registre se é fato ou suposição.
 
-1. Enquadramento preliminar: o que dá para ver com o briefing e a pesquisa disponível.
-2. Hipóteses, cada uma com nível de confiança e justificativa.
-3. Perguntas para o cliente, agrupadas por tema, ancoradas em dado quando houver, cada uma com o motivo de importar.
-4. Próximo movimento: quando as respostas voltarem, fechar as Fases 2, 3 e 4 em uma sessão curta de diálogo.
+Pare quando chegar a algo em que dá para mexer, ou a algo que a pessoa não controla e precisa levar em conta. Os dois servem. Diga qual dos dois é.
 
-## Perguntas ancoradas em dados
+Dois cuidados:
 
-Quando uma pergunta envolver algo que se pode pesquisar (mercado, categoria, região, dado público, oferta concorrente, série histórica), pesquise antes de perguntar e apoie a pergunta no dado encontrado, com a fonte. A pesquisa apoia a pergunta. Ela não substitui a pessoa, que continua sendo quem classifica, quem responde os porquês e quem decide do que abrir mão.
+- **Círculo.** "Não vendemos porque não nos conhecem, não nos conhecem porque não anunciamos, não anunciamos porque não vendemos." A conversa voltou ao começo. Procure fora do círculo: no produto, no preço, no atendimento, na entrega.
+- **Causa única cedo demais.** Antes de fechar, pergunte que outra explicação caberia nos mesmos fatos. Se houver uma, fique com a que tem mais prova e registre a outra.
 
-Pesquise antes quando a pergunta tocar região específica, categoria que muda rápido, dado de mercado que pode ser conferido ou setor com vocabulário e números próprios.
+### 3. Escrever em uma frase
 
-Não pesquise quando a pergunta for sobre intenção, mandato, política interna ou percepção de quem está na conversa. Esses dados estão com a pessoa, e não na web. Sem ferramenta de busca disponível, diga que a pergunta vai sem dado e siga.
+Escreva o problema em uma frase, com quem, o que acontece e por quê. Uma pessoa de fora do marketing precisa entender. Mostre a frase e confira três coisas (detalhe em `references/tres-testes.md`):
 
-## Estrutura da sessão
+1. **Dá para estar errada?** Que fato mostraria que o problema é outro?
+2. **De quem é o problema?** Deste negócio, do mercado inteiro ou de um costume da sociedade? É aí que a pessoa consegue agir?
+3. **É a causa?** Se a solução der certo, o problema volta em um ano?
 
-Cinco fases, cada uma com regra de saída. Não pule fases. Não junte duas em uma. Se a pessoa resistir, explique por que a fase importa e siga. Faça uma pergunta por vez e escreva o resultado de cada fase antes de abrir a seguinte.
+Se a frase não passar, diga em qual ponto e volte à causa. Se faltar um dado que ninguém tem agora, a frase segue como **provisória**, com o que falta descobrir.
 
-Antes da Fase 1, combine onde o documento será salvo. Padrão: `01-problema.md` na pasta do projeto que a pessoa indicar, ou na pasta atual.
+### 4. Escolher o que muda
 
-### Fase 1: da demanda à classificação
+- **O que precisa mudar primeiro.** Um objetivo principal. Se houver número, use o da pessoa. Não invente meta.
+- **O que fica para depois.** Escreva o que foi deixado de fora e por quê.
 
-A pessoa trouxe alguma coisa. Antes de aceitar como "problema", classifique o que é. Pergunte, citando literalmente o que ela trouxe:
+Quando houver cliente ou chefe, compare o que foi pedido com o que o problema mostra. Se forem diferentes, registre a diferença e quem decide. Não conte como acordo o que ainda não foi conversado.
 
-> "Isso que você trouxe é qual destas coisas?
-> 1. **Demanda** do cliente (pediu X, e pode não ser de X que precisa)
-> 2. **Sintoma** observado (algo acontece, ainda não se sabe por quê)
-> 3. **Hipótese** sua (você acha que sabe, falta validar)
-> 4. **Decisão de negócio** disfarçada de problema (já foi decidido, falta executar)
-> 5. **Tensão cultural** ou de categoria (não é do cliente, é do mundo ao redor)
-> 6. **Ansiedade de alguém** com poder (alguém quer movimento, sem problema claro)"
+### 5. Achar a pessoa por trás
 
-Cada classificação muda o método dali em diante. Não aceite "é um pouco de tudo". Peça uma escolha. Se a pessoa hesitar, ajude com perguntas:
+Todo problema de negócio acontece com alguém. Proponha, em poucas linhas, quem vive isso, em que momento e o que sente. Peça para a pessoa corrigir com uma cena que ela viu. Se ninguém viu ou ouviu, marque como suposição.
 
-- Quem está pedindo? (cliente, alguém de dentro, você)
-- Existe dado observado, ou é leitura subjetiva?
-- A solução já vem dentro da formulação? (sinal forte de demanda ou de decisão)
-- O problema sumiria se a categoria mudasse, ou é específico deste cliente?
+Pare aí. Insight, slogan e campanha vêm depois.
 
-**Regra de saída:** classificação combinada e escrita. Se for "decisão de negócio" ou "ansiedade", considere parar aqui e dizer: "Não há problema a definir. Há execução a entregar (decisão) ou conversa política a ter (ansiedade). Quer seguir mesmo assim?"
+## Quando a pessoa quer parar
 
-**Se parar aqui, registre.** Gere `00-nao-problema.md` com três partes: a demanda literal, a classificação com o motivo, e o que existe no lugar do problema. Sessão que para sem registro se repete em três meses.
+"Chega", "faz logo" e "não tenho tempo" encerram as perguntas. Não insista. Entregue o que há, com a frase provisória e as suposições à vista, e diga qual resposta mais mudaria o resultado.
 
-### Fase 2: do sintoma à causa
+## Quando a resposta está com outra pessoa
 
-Aplique os 5 Porquês com rigor, um por vez, escrevendo a cadeia.
+Às vezes quem conversa não fala com o cliente ou não tem os dados. Nesse caso, entregue um documento com:
 
-Pare quando o "porquê" começar a se repetir ou a sair do alcance de quem vai agir. Exemplo: "não vendemos, porque não nos conhecem, porque não comunicamos, porque não há verba". A cadeia parou na verba, e não no produto. O problema é de verba, e não de comunicação.
+1. O que já dá para ver, separado em fato e suposição.
+2. Até sete perguntas para levar, cada uma com o motivo.
+3. O que fazer quando as respostas voltarem.
 
-Cuidado com problema circular, que parece cadeia causal e só gira: "não vendemos, porque não nos conhecem, porque não comunicamos, porque não há verba, porque não vendemos". Quando a cadeia volta ao ponto de partida, a formulação está errada e o problema real está fora do círculo (no produto, no modelo, na margem). Reabra a Fase 1.
+## O que entregar
 
-Quando a pessoa disser "acho que cheguei", pergunte:
+Na conversa, sempre:
 
-> "O que justifica parar aqui? Você bateu numa restrição estrutural (verba, política, capacidade), humana (motivação, percepção, hábito) ou cultural (valor, símbolo, categoria)?"
+```markdown
+**O problema:** uma frase. (confirmado ou provisório)
 
-**Regra de saída:** cadeia causal escrita, com o ponto de parada justificado.
+**O que sabemos:** os fatos que sustentam a frase.
+**O que estamos supondo:** as suposições, e como conferir cada uma.
+**O que muda primeiro:** o objetivo principal.
+**O que fica para depois:** o que saiu, e por quê.
 
-### Fase 3: da causa à definição que pode ser provada errada
+**Primeiro passo:** uma ação pequena, que dê para fazer agora.
+```
 
-Reescreva o problema em **uma única frase declarativa**. Se não cabe em uma frase, ainda não está claro. Negocie até caber.
+O primeiro passo costuma ser conferir a suposição mais importante. Como escolher: `references/proximo-passo.md`.
 
-Depois aplique os três testes, nesta ordem (detalhe em `references/tres-testes.md`):
+### Documento
 
-1. **Falsificabilidade:** "Como saberíamos que essa definição está errada? Que dado, observação ou comportamento provaria que o problema é outro?"
-2. **Altura:** "Esse problema está na altura do cliente, da categoria ou da cultura? Essa altura bate com o que se espera desta sessão?"
-3. **Causa ou sintoma:** "Se a solução funcionar, o problema volta em doze meses?"
+Ofereça o documento quando o trabalho for para outra pessoa, quando houver pasta de projeto ou quando a pessoa pedir. Use `references/modelo-de-documento.md`, na versão que couber. O nome padrão é `01-problema.md`. Diga onde vai gravar e deixe de fora nome de cliente final, saúde, dinheiro pessoal e senha.
 
-Se a pessoa não conseguir responder o primeiro, a definição é uma declaração, e não um diagnóstico. Se o problema volta, é sintoma. Nos dois casos, retorne à Fase 2.
+Se o documento for para quem não participou da conversa, escreva sem os termos do método e termine com um resumo curto, pronto para mandar por mensagem.
 
-**Regra de saída:** uma frase, sem jargão, com critério observável de falsificação, altura declarada e aprovação no teste de causa.
+## Antes de entregar
 
-### Fase 4: da definição ao objetivo priorizado
+- A frase é uma só, e alguém de fora do marketing entende?
+- Está claro o que a derrubaria?
+- Tudo o que é suposição está marcado?
+- Há um objetivo principal, e não dois?
+- O que ficou de fora está escrito?
 
-Três passos:
+## Com as outras skills do pacote
 
-**4.1. Objetivo do cliente.** O que o cliente diz que quer alcançar ao resolver esse problema?
+Esta skill funciona sozinha. Se as outras estiverem instaladas, elas leem o `01-problema.md`. Sugira uma e espere a decisão:
 
-**4.2. Objetivo de quem faz a estratégia.** Dada a definição construída, qual deveria ser o objetivo? Pode coincidir ou divergir.
+- `trend-spotting`: falta entender o que o mercado repete e o que mudou na vida do público.
+- `tension-mining`: há entrevistas, avaliações ou dados para analisar, ou é preciso planejar a pesquisa.
+- `four-points`: já existe uma tensão com prova, e falta transformá-la em estratégia.
 
-**4.3. Resolver a divergência.** Se o cliente quer X e a estratégia aponta Y, quem prevalece e por quê?
+## Exemplos
 
-Não aceite "os dois importam". Peça uma escolha. Se prevalece o cliente, registre o motivo (limite de mandato, decisão política, alinhamento). Se prevalece a leitura da estratégia, registre o motivo (evidência, lógica, risco). Se houve concessão por motivo político, isso vai para o documento marcado como tal. Daqui a um ano, esse registro mostra onde se cedeu, onde se manteve a posição e o que aconteceu depois.
-
-Depois, priorize:
-
-- 1 objetivo primário
-- até 2 objetivos secundários, subordinados ao primário
-- 1 declaração explícita do que fica de fora
-
-**Regra de saída:** objetivo primário, secundários subordinados, renúncia declarada.
-
-### Fase 5: o problema como motor
-
-O problema definido serve também de matéria para a história que a marca vai contar. Antes de fechar, responda com a pessoa, em uma ou duas linhas cada:
-
-1. **Problema humano.** Qual é o problema de gente por trás do problema de negócio?
-2. **Quem sente.** Quem vive isso na pele, e em que momento?
-3. **Drama.** Que emoção faz esse problema render história: medo, status, vergonha, pertencimento, injustiça?
-4. **Empatia.** Esse problema aproxima a marca de pessoas, ou é interno demais para tocar alguém?
-5. **Posse.** A marca pode assumir esse problema em público? O que isso significaria?
-
-**Regra de saída:** as cinco respostas escritas. Se o problema humano não aparece, a definição da Fase 3 provavelmente ainda está em linguagem de negócio. Volte.
-
-**Fronteira.** A Fase 5 só dá nome ao drama. Ela não formula tensões com evidência e não escreve insight. Isso é trabalho das etapas seguintes.
-
-## O documento
-
-Sempre gere o documento, mesmo em sessão rápida. Use `references/modelo-de-documento.md`.
-
-**Versão curta:** seções essenciais, cadeia causal com dois ou três níveis, critério de falsificação em uma linha.
-
-**Versão completa:** todas as seções desenvolvidas, hipóteses com nível de confiança, próximo passo justificado.
-
-Decida entre as duas por sinais da própria conversa, nunca por tempo decorrido. Três sinais: (1) a cadeia causal passou de três níveis; (2) apareceu ao menos uma hipótese não validada da qual a definição depende; (3) a Fase 4 mostrou divergência entre o objetivo do cliente e o da estratégia. Com dois dos três, use a versão completa, mesmo que o pedido tenha sido por rapidez.
-
-Salve o arquivo e entregue apontando o caminho.
-
-### Versão para repassar
-
-Quando o documento for para outra pessoa (atendimento, cliente, criação), produza também uma versão de leitura direta, em arquivo separado:
-
-- Sem nomes de fase nem termos do método ("Fase 2", "regra de saída"). Isso interessa a quem conduz, e não a quem recebe.
-- Frases de tamanhos variados, com número, nome e fonte onde houver.
-- Sem vocabulário de enchimento ("vale ressaltar", "é importante destacar", "robusto", "fundamental").
-- No fim, uma seção "Versão para mensagem": o essencial em poucas linhas, com no máximo sete perguntas, para enviar por chat ou e-mail curto.
-
-## O que a skill nunca faz
-
-1. **Nunca executa o passo seguinte por conta própria.** Ao final, sugere o próximo movimento com justificativa em uma frase (ver `references/proximo-passo.md`). A decisão é da pessoa.
-2. **Nunca aceita definição com mais de uma frase.**
-3. **Nunca pula a classificação da Fase 1**, mesmo que a pessoa diga "já sei que é sintoma".
-4. **Nunca acelera cortando fase.** Versão curta reduz profundidade, e não etapas.
-5. **Nunca aprova formulação fraca por gentileza.** Se a definição não passa nos três testes, volta.
-
-## Quando a pessoa resiste
-
-**"Já sei o problema, vamos direto para a definição."** Peça a definição em uma frase. Na maioria das vezes a frase não passa no teste de falsificabilidade e a resistência cede sozinha. Se passar, as Fases 1 e 2 viram confirmação rápida.
-
-**"Não tenho tempo."** Ofereça a versão curta, mantendo as cinco fases.
-
-**"O cliente já disse que é X."** Trate a posição do cliente como informação, e não como veredito. Conduza as fases e veja se a definição que aparece bate com a do cliente. Se bater, registre a coerência. Se não bater, o documento registra a divergência e pede decisão consciente na Fase 4.
-
-## Conferência antes de fechar
-
-- [ ] A definição cabe em uma frase?
-- [ ] Ela pode ser provada errada, com critério observável?
-- [ ] A altura está declarada (cliente, categoria ou cultura)?
-- [ ] Resolver a causa impede o problema de voltar?
-- [ ] Uma pessoa de fora do marketing entende a frase?
-- [ ] Há um objetivo primário, e não dois?
-- [ ] A renúncia está escrita?
-- [ ] As hipóteses estão marcadas como hipóteses?
-- [ ] A Fase 5 registrou problema humano, quem sente, drama, empatia e posse?
-- [ ] A Fase 5 parou no drama, sem escrever tensão formal nem insight?
-
-Se algum item falhar, volte à fase correspondente.
-
-## Trabalhando com as outras skills do pacote
-
-Esta skill funciona sozinha. Se as skills `trend-spotting`, `tension-mining` e `four-points` estiverem instaladas, o documento `01-problema.md` é a entrada delas:
-
-- Falta leitura da categoria e da cultura: sugira `trend-spotting` no modo tensão cultural.
-- Há pesquisa, entrevistas ou dados e as tensões ainda não foram extraídas, ou falta desenhar a pesquisa: sugira `tension-mining`.
-- Já existe ao menos uma tensão humana com evidência (dado, fala literal ou comportamento observado): sugira `four-points`.
-
-Sugira com uma frase de justificativa. Não invoque.
-
-## Referências
-
-- `references/tres-testes.md`: os três testes em detalhe
-- `references/modelo-de-documento.md`: modelo do documento final
-- `references/proximo-passo.md`: como escolher e apresentar o próximo passo
-- `exemplos/quintal-01-problema.md`: exemplo completo de saída, com marca fictícia
+- `exemplos/confeitaria-conversa.md`: uma conversa curta, de quem cuida do próprio negócio
+- `exemplos/quintal-01-problema.md`: um documento completo, a partir do pedido de um cliente
 
 ## Créditos
 
-Os princípios de clareza desta skill seguem ideias de Shane Parrish, em [*Clear Thinking*](https://fs.blog/clear/) (2023): separar a conversa que define o problema da conversa que o resolve, deixar a definição com quem responde pelo resultado e perguntar se a solução resiste ao tempo, para distinguir causa de sintoma. A redação e o prazo de doze meses são desta skill. A ideia de procurar o problema humano por trás do problema de negócio vem de Mark Pollard, em *Strategy Is Your Words* (2020). Os 5 Porquês vêm do Sistema Toyota de Produção. A sequência de fases, as seis classificações de demanda, o teste de altura e os modelos de documento são formulação desta skill.
+Separar a conversa sobre o problema da conversa sobre a solução, e perguntar se a solução resiste ao tempo, são ideias de Shane Parrish em [*Clear Thinking*](https://fs.blog/clear/) (2023). Procurar o problema humano por trás do problema de negócio vem de Mark Pollard, em *Strategy Is Your Words* (2020). Os cinco porquês vêm do Sistema Toyota de Produção. O restante é formulação desta skill.

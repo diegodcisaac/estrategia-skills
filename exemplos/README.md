@@ -29,7 +29,7 @@ Um caso do início ao fim, para mostrar o que cada skill entrega e como uma alim
 
 | Etapa | Skill | Documento | O que acontece |
 |---|---|---|---|
-| 1 | `problem-framing` | [quintal-01-problema.md](../skills/problem-framing/exemplos/quintal-01-problema.md) | O pedido de campanha é tratado como demanda, e não como problema. A causa aparece no cancelamento, e a definição fecha em uma frase |
+| 1 | `problem-framing` | [quintal-01-problema.md](../skills/problem-framing/exemplos/quintal-01-problema.md) | O pedido de campanha fica guardado até a causa aparecer. A perda está no cancelamento, e o problema cabe em uma frase, ainda provisória |
 | 2 | `trend-spotting` | [quintal-02-leitura-cultural.md](../skills/trend-spotting/exemplos/quintal-02-leitura-cultural.md) | A categoria só fala com quem come sozinho. Três tensões são testadas, uma passa |
 | 3 | `tension-mining` | [quintal-03-tensoes.md](../skills/tension-mining/exemplos/quintal-03-tensoes.md) | A base de cancelamentos e as entrevistas são mineradas. Sai um inventário com uma tensão decisiva, duas qualificadoras e quatro descartes |
 | 4 | `four-points` | [quintal-04-four-points.md](../skills/four-points/exemplos/quintal-04-four-points.md) | A tensão decisiva vira Four Points, passa em seis testes e ganha a narrativa "O cuidado senta à mesa" |
@@ -38,7 +38,7 @@ Um caso do início ao fim, para mostrar o que cada skill entrega e como uma alim
 
 Crie uma pasta vazia, cole o briefing acima em um arquivo `briefing.md` e peça ao agente:
 
-1. "Leia o briefing.md e enquadre o problema." Responda às perguntas com os dados da tabela. A skill grava `01-problema.md`.
+1. "Leia o briefing.md, me ajude a entender o problema e grave o documento." Responda às perguntas com os dados da tabela. A skill grava `01-problema.md`.
 2. "Faça a leitura cultural da categoria." A skill grava `02-leitura-cultural.md`.
 3. "Minere as tensões deste material." A skill grava `03-tensoes.md`.
 4. "Transforme a tensão decisiva em Four Points." A skill grava `04-four-points.md`.

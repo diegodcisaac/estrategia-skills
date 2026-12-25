@@ -52,7 +52,7 @@ Usadas juntas, a primeira alimenta a segunda: a tensão cultural entra na minera
 
 | Skill | Para que serve | Entrega |
 |---|---|---|
-| [`problem-framing`](skills/problem-framing/SKILL.md) | Enquadrar o problema antes de qualquer execução. Classifica a demanda, desce até a causa, escreve a definição e só fecha quando ela passa em três testes | Documento de enquadramento com definição, objetivo priorizado, hipóteses e próximo passo |
+| [`problem-framing`](skills/problem-framing/SKILL.md) | Descobrir qual é o problema antes de gastar tempo e dinheiro com a solução. Conversa uma pergunta por vez, vai do pedido até a causa e serve para o próprio negócio ou para trabalho de cliente | O problema em uma frase, o que é fato, o que é suposição, o que muda primeiro e o primeiro passo |
 | [`trend-spotting`](skills/trend-spotting/SKILL.md) | Ler a cultura ao redor da marca. No modo tensão, chega a contradições no formato "X, mas Y" com evidência. No modo varredura, mapeia tendências com STEEP, PESTEL ou TAPESTRY | Leitura cultural com tensões aprovadas e descartadas, ou relatório de tendências |
 | [`tension-mining`](skills/tension-mining/SKILL.md) | Extrair tensões de material bruto: pesquisas, transcrições, avaliações, dados de comportamento. Dez movimentos de mineração, peso pela melhor evidência e seis testes por tensão. Sem material, desenha a pesquisa | Inventário de tensões em ordem de peso, fatos exclusivos da marca achados no material, descartes com motivo, ou roteiro de prompts de pesquisa |
 | [`four-points`](skills/four-points/SKILL.md) | Transformar tensão em proposição estratégica no framework Four Points, de Mark Pollard. Recusa gerar sem evidência e roda seis testes visíveis | Four Points aprovado, descartes com motivo e narrativa da estratégia em uma página |
@@ -121,6 +121,7 @@ No aplicativo Claude, compacte cada pasta de skill em um arquivo `.zip` (a pasta
 
 Fale normalmente. As skills entram quando o assunto pede:
 
+- "Minhas vendas caíram e não sei por quê. Me ajuda a entender?"
 - "Recebi este briefing e acho que está torto. Qual é o problema real aqui?"
 - "Faça a leitura cultural desta categoria e me traga as tensões."
 - "Minere as tensões destas entrevistas e destes dados."
@@ -136,7 +137,7 @@ Para o trabalho em sequência, mantenha os documentos na mesma pasta com os nome
 
 - **Não inventam evidência.** Sem dado, fala ou comportamento observado, a `four-points` recusa gerar e diz o que falta. A `tension-mining` não minera sem matéria-prima e rebaixa o peso de toda tensão que não tem dado de decisão. Sem ferramenta de busca, a `trend-spotting` trabalha com o material que você der e marca o resto como hipótese.
 - **Não escrevem campanha.** Nada de tagline, texto publicitário ou peça. O pacote para na estratégia.
-- **Não apressam a definição do problema.** A `problem-framing` atrasa a conversa de propósito e volta atrás se a definição estiver frouxa. Se o seu problema já está bem definido, ela avisa e para.
+- **Não dão certeza onde falta prova.** Se você quiser parar antes da hora, a `problem-framing` entrega o que há e marca o resultado como provisório. Se o seu problema já está claro, ela avisa e sugere o próximo passo.
 - **Não substituem pesquisa.** Elas organizam e testam o raciocínio, e o resultado depende da qualidade do material que você entrega.
 - **Não executam a etapa seguinte sozinhas.** Cada uma sugere o próximo passo e espera você decidir.
 

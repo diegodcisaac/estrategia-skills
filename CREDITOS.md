@@ -34,15 +34,15 @@ Estas skills aplicam métodos e conceitos de outras pessoas. Esta página diz o 
 **De quem é:** Shane Parrish.
 **O que é dele:** a ideia de separar a conversa que define o problema da conversa que o resolve, a de que a definição cabe a quem responde pelo resultado, e a pergunta sobre a solução resistir ao tempo, para distinguir causa de sintoma.
 **Onde ler:** *Clear Thinking* (2023), [fs.blog/clear](https://fs.blog/clear/).
-**O que é formulação deste pacote:** as cinco fases da skill `problem-framing`, as seis classificações de demanda, os testes de falsificabilidade e de altura, o prazo de doze meses no teste de causa, os dois modos de uso e o modelo de documento.
+**O que é formulação deste pacote:** as cinco etapas da skill `problem-framing`, os seis tipos de pedido, as conferências sobre o que derrubaria a frase e de quem é o problema, o prazo de um ano na conferência de causa e o modelo de documento.
 
 ## Cinco porquês
 
-Técnica de análise de causa associada ao Sistema Toyota de Produção e a Taiichi Ohno. A skill `problem-framing` usa a técnica na fase de causa, com pontos de parada próprios.
+Técnica de análise de causa associada ao Sistema Toyota de Produção e a Taiichi Ohno. A skill `problem-framing` usa a técnica na etapa de causa, com pontos de parada próprios.
 
 ## Problema humano antes do problema de negócio
 
-Procurar o problema humano por trás do problema de negócio é o primeiro dos quatro pontos de Mark Pollard. A Fase 5 da skill `problem-framing` e a regra 1 da skill `four-points` seguem esse espírito, com perguntas e testes próprios.
+Procurar o problema humano por trás do problema de negócio é o primeiro dos quatro pontos de Mark Pollard. A etapa 5 da skill `problem-framing` e a regra 1 da skill `four-points` seguem esse espírito, com perguntas e testes próprios.
 
 ## Frameworks de macroambiente
 

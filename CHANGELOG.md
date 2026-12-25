@@ -1,5 +1,14 @@
 # Histórico de versões
 
+## Próxima versão
+
+- `problem-framing` 0.3.0: conversa em palavras comuns, com palpite em cada pergunta
+- `problem-framing`: atende quem cuida do próprio negócio, com exemplo novo (confeitaria)
+- `problem-framing`: para quando a pessoa quer e entrega o resultado como provisório
+- `problem-framing`: cada passo da causa vem marcado como fato ou suposição
+- `problem-framing`: o campo `altura` do documento agora se chama `foco`, com os valores negócio, mercado e cultura
+- Exemplo da Quintal: a causa passa a constar como suposição, porque o motivo mais citado responde por 38% dos cancelamentos
+
 ## 0.2.0
 
 - Nova skill `tension-mining`: mineração de tensões em material bruto, com dez movimentos, hierarquia de evidência, bateria de seis testes e modo de desenho de pesquisa

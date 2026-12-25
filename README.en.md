@@ -52,7 +52,7 @@ Used together, the first feeds the second: a cultural tension enters the mining 
 
 | Skill | What it is for | What you get |
 |---|---|---|
-| [`problem-framing`](skills/problem-framing/SKILL.md) | Framing the problem before any execution. It classifies the request, digs to the cause, writes the definition, and only closes when it passes three tests | A framing document with the definition, the prioritized goal, hypotheses and next step |
+| [`problem-framing`](skills/problem-framing/SKILL.md) | Finding out what the problem is before spending time and money on a solution. It asks one question at a time, goes from the request to the cause, and works for your own business or for client work | The problem in one sentence, what is fact, what is assumption, what changes first and the first step |
 | [`trend-spotting`](skills/trend-spotting/SKILL.md) | Reading the culture around the brand. In tension mode, it reaches contradictions in the form "X, but Y", with evidence. In scanning mode, it maps trends with STEEP, PESTEL or TAPESTRY | A cultural reading with approved and discarded tensions, or a trend report |
 | [`tension-mining`](skills/tension-mining/SKILL.md) | Extracting tensions from raw material: research, transcripts, reviews, behavioral data. Ten mining moves, weight set by the best evidence, and six tests per tension. With no material, it designs the research | An inventory of tensions ordered by weight, facts unique to the brand found in the material, discards with reasons, or a set of research prompts |
 | [`four-points`](skills/four-points/SKILL.md) | Turning a tension into a strategic proposition with Mark Pollard's Four Points framework. It refuses to generate without evidence and runs six visible tests | An approved Four Points, discards with reasons, and a one-page strategy narrative |
@@ -136,7 +136,7 @@ To work in sequence, keep the documents in the same folder with the default name
 
 - **They do not invent evidence.** Without data, a quote or an observed behavior, `four-points` refuses to generate and says what is missing. `tension-mining` does not mine without raw material and lowers the weight of any tension that has no decision data. Without a search tool, `trend-spotting` works with the material you provide and marks the rest as hypothesis.
 - **They do not write campaigns.** No taglines, copy or creative work. The package stops at strategy.
-- **They do not rush the problem definition.** `problem-framing` slows the conversation on purpose and goes back if the definition is loose. If your problem is already well defined, it says so and stops.
+- **They do not claim certainty without proof.** If you want to stop early, `problem-framing` delivers what there is and marks it as provisional. If your problem is already clear, it says so and suggests the next step.
 - **They do not replace research.** They organize and test the reasoning, and the result depends on the quality of the material you provide.
 - **They do not run the next step on their own.** Each one suggests the next step and waits for you to decide.
 
