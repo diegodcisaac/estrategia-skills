@@ -1,3 +1,5 @@
+![estrategia-skills](assets/banner.png)
+
 # Estratégia Skills
 
 **Do briefing torto ao insight que só a sua marca assina, com a evidência à vista em cada etapa.**
