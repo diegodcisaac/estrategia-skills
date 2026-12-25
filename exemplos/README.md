@@ -32,7 +32,7 @@ Um caso do início ao fim, para mostrar o que cada skill entrega e como uma alim
 | 1 | `problem-framing` | [quintal-01-problema.md](../skills/problem-framing/exemplos/quintal-01-problema.md) | O pedido de campanha fica guardado até a causa aparecer. A perda está no cancelamento, e o problema cabe em uma frase, ainda provisória |
 | 2 | `trend-spotting` | [quintal-02-leitura-cultural.md](../skills/trend-spotting/exemplos/quintal-02-leitura-cultural.md) | A categoria só fala com quem come sozinho. Três tensões são testadas, uma passa |
 | 3 | `tension-mining` | [quintal-03-tensoes.md](../skills/tension-mining/exemplos/quintal-03-tensoes.md) | A base de cancelamentos e as entrevistas são lidas por inteiro. Sai uma tensão decisiva, duas de apoio, e o que poderia desmentir tudo |
-| 4 | `four-points` | [quintal-04-four-points.md](../skills/four-points/exemplos/quintal-04-four-points.md) | A tensão decisiva vira Four Points, passa em seis testes e ganha a narrativa "O cuidado senta à mesa" |
+| 4 | `four-points` | [quintal-04-four-points.md](../skills/four-points/exemplos/quintal-04-four-points.md) | A tensão com a melhor prova vira estratégia, passa em seis testes e ganha a história "O cuidado senta à mesa" |
 
 ## Para repetir o caso
 
@@ -41,6 +41,6 @@ Crie uma pasta vazia, cole o briefing acima em um arquivo `briefing.md` e peça 
 1. "Leia o briefing.md, me ajude a entender o problema e grave o documento." Responda às perguntas com os dados da tabela. A skill grava `01-problema.md`.
 2. "Faça a leitura cultural da categoria." A skill grava `02-leitura-cultural.md`.
 3. "Minere as tensões deste material." A skill grava `03-tensoes.md`.
-4. "Transforme a tensão decisiva em Four Points." A skill grava `04-four-points.md`.
+4. "Transforme a tensão principal em estratégia e grave o documento, com a história em uma página." A skill grava `04-four-points.md`.
 
-O resultado não sai idêntico ao exemplo, e não deveria. O que se repete é a estrutura, os testes e a recusa em avançar sem evidência. Como os concorrentes são inventados, a leitura da categoria na etapa 2 depende do que você informar.
+O resultado não sai idêntico ao exemplo, e não deveria. O que se repete é o caminho: perguntar, mostrar a prova e dizer o que ainda é suposição. Como os concorrentes são inventados, a leitura da categoria na etapa 2 depende do que você informar.

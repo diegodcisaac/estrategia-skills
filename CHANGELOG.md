@@ -1,6 +1,8 @@
 # Histórico de versões
 
-## Próxima versão
+## 0.3.0
+
+- Página do pacote reescrita: começa pela situação da pessoa, e a instalação pelo aplicativo vem primeiro
 
 - `problem-framing` 0.3.0: conversa em palavras comuns, com palpite em cada pergunta
 - `problem-framing`: atende quem cuida do próprio negócio, com exemplo novo (confeitaria)
@@ -16,6 +18,11 @@
 - `tension-mining`: resumo na conversa, com a prova e o que pode desmentir. O documento só é feito quando ajuda
 - `tension-mining`: a sondagem virou um passo do planejamento da pesquisa, e a prontidão de flip saiu, porque a `four-points` já faz esse teste
 - `tension-mining`: detalhes foram para `onde-procurar.md` e `planejar-pesquisa.md`
+- `four-points` 0.3.0: conversa em palavras comuns, mostra opções de virada e a pessoa escolhe, com exemplo novo (café)
+- `four-points`: começa com uma coisa real que o cliente disse ou fez. Com pouca prova, a estratégia sai como provisória
+- `four-points`: o resultado traz o que pode dar errado e um teste pequeno. A história em uma página e o documento são feitos quando ajudam
+- `four-points`: a avaliação começa pelo que funciona e considera o motivo de quem discorda
+- `four-points`: `antipadroes.md` agora é `erros-comuns.md`, e o caso Sriracha ganhou versão em português
 - Exemplo da Quintal: a causa passa a constar como suposição, porque o motivo mais citado responde por 38% dos cancelamentos
 
 ## 0.2.0

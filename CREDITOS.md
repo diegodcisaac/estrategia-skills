@@ -7,14 +7,14 @@ Estas skills aplicam métodos e conceitos de outras pessoas. Esta página diz o 
 **De quem é:** Mark Pollard.
 **O que é dele:** o framework de quatro campos (Problem, Insight, Advantage, Strategy) para resumir uma estratégia.
 **Onde ler:** *Strategy Is Your Words* (2020), [markpollard.net](https://www.markpollard.net) e a comunidade [Sweathead](https://www.sweathead.com).
-**O que é formulação deste pacote:** a porta de entrada por evidência, a regra do flip por eixo e os três mecanismos, a hierarquia de peso das tensões (decisiva, qualificadora, ornamental), os três planos, a bateria de seis testes, a regra "mostrar que", o modo crítica e as regras da narrativa da estratégia. Se alguma dessas regras contradisser o autor, vale o autor.
+**O que é formulação deste pacote:** o mínimo de prova para começar, os três jeitos de virar o problema, a tabela de peso (decisiva, qualificadora, pista), os seis testes, a regra "mostrar que", a avaliação de um Four Points pronto e a história em uma página. Se alguma dessas regras contradisser o autor, vale o autor.
 
 ## Caso Sriracha
 
 **De quem é:** Natalie Brinkman.
 **O que é dela:** os três Four Points para Sriracha (doze frases em inglês), escritos, segundo o autor deste pacote, como exercício no Miami Ad School Accelerator. Estão em [`caso-sriracha.md`](skills/four-points/references/caso-sriracha.md) como citação, no original. Pertencem à autora e ficam fora da licença MIT deste repositório.
 **Onde ouvir:** Mark Pollard comentou a estratégia no episódio [A Strategy For Sriracha](https://creators.spotify.com/pod/profile/sweathead-by-mark-pollard/episodes/A-Strategy-For-Sriracha--GetToBy--Tensions-Facing-Strategists-And-Advertising-News---Hells-Kitchen--NYC-e22jo73) do podcast Sweathead.
-**O que é formulação deste pacote:** a análise em português de cada Four Points (eixo, mecanismo, ligação) e a seção de limites do caso.
+**O que é formulação deste pacote:** a versão aproximada em português, os comentários sobre cada Four Points e a seção sobre o que o caso não ensina.
 
 ## Estratégia cultural
 
@@ -42,7 +42,7 @@ Técnica de análise de causa associada ao Sistema Toyota de Produção e a Taii
 
 ## Problema humano antes do problema de negócio
 
-Procurar o problema humano por trás do problema de negócio é o primeiro dos quatro pontos de Mark Pollard. A etapa 5 da skill `problem-framing` e a regra 1 da skill `four-points` seguem esse espírito, com perguntas e testes próprios.
+Procurar o problema humano por trás do problema de negócio é o primeiro dos quatro pontos de Mark Pollard. A etapa 5 da skill `problem-framing` e o passo 2 da skill `four-points` seguem esse espírito, com perguntas e testes próprios.
 
 ## Frameworks de macroambiente
 
