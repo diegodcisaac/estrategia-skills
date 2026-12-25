@@ -54,7 +54,7 @@ Usadas juntas, a primeira alimenta a segunda: a tensão cultural entra na minera
 |---|---|---|
 | [`problem-framing`](skills/problem-framing/SKILL.md) | Descobrir qual é o problema antes de gastar tempo e dinheiro com a solução. Conversa uma pergunta por vez, vai do pedido até a causa e serve para o próprio negócio ou para trabalho de cliente | O problema em uma frase, o que é fato, o que é suposição, o que muda primeiro e o primeiro passo |
 | [`trend-spotting`](skills/trend-spotting/SKILL.md) | Entender o que está mudando na vida das pessoas e o que isso quer dizer para a marca. Responde se vale entrar em uma tendência, faz a leitura cultural de um mercado ou monta um radar de mudanças | Uma sugestão com o motivo, uma contradição do público com a prova, ou três a cinco mudanças em ordem de prioridade |
-| [`tension-mining`](skills/tension-mining/SKILL.md) | Extrair tensões de material bruto: pesquisas, transcrições, avaliações, dados de comportamento. Dez movimentos de mineração, peso pela melhor evidência e seis testes por tensão. Sem material, desenha a pesquisa | Inventário de tensões em ordem de peso, fatos exclusivos da marca achados no material, descartes com motivo, ou roteiro de prompts de pesquisa |
+| [`tension-mining`](skills/tension-mining/SKILL.md) | Ler entrevistas, avaliações, comentários e dados para encontrar o que o cliente quer e o que o segura. Sem material, planeja a pesquisa e escreve os pedidos prontos | As tensões em ordem de peso, cada uma com a prova, o que pode desmentir e o que falta saber |
 | [`four-points`](skills/four-points/SKILL.md) | Transformar tensão em proposição estratégica no framework Four Points, de Mark Pollard. Recusa gerar sem evidência e roda seis testes visíveis | Four Points aprovado, descartes com motivo e narrativa da estratégia em uma página |
 
 ## Veja funcionando
@@ -125,6 +125,7 @@ Fale normalmente. As skills entram quando o assunto pede:
 - "Recebi este briefing e acho que está torto. Qual é o problema real aqui?"
 - "Vale a pena a minha marca entrar nessa trend?"
 - "Faça a leitura cultural desta categoria e me traga as tensões."
+- "Tenho um monte de avaliações de clientes. O que elas dizem?"
 - "Minere as tensões destas entrevistas e destes dados."
 - "Só tenho o problema. Que pesquisa eu preciso pedir?"
 - "Transforme estas tensões em um Four Points."

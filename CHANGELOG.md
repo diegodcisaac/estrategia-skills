@@ -12,6 +12,10 @@
 - `trend-spotting`: um retrato de hoje deixa de valer como prova de mudança
 - `trend-spotting`: saíram as faixas de adoção em porcentagem, que não tinham fonte
 - `trend-spotting`: `frameworks.md` agora é `roteiros-de-busca.md`
+- `tension-mining` 0.3.0: começa pelo material que a pessoa já tem, com exemplo novo (avaliações de um café)
+- `tension-mining`: resumo na conversa, com a prova e o que pode desmentir. O documento só é feito quando ajuda
+- `tension-mining`: a sondagem virou um passo do planejamento da pesquisa, e a prontidão de flip saiu, porque a `four-points` já faz esse teste
+- `tension-mining`: detalhes foram para `onde-procurar.md` e `planejar-pesquisa.md`
 - Exemplo da Quintal: a causa passa a constar como suposição, porque o motivo mais citado responde por 38% dos cancelamentos
 
 ## 0.2.0

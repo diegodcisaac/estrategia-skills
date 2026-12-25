@@ -31,7 +31,7 @@ Um caso do início ao fim, para mostrar o que cada skill entrega e como uma alim
 |---|---|---|---|
 | 1 | `problem-framing` | [quintal-01-problema.md](../skills/problem-framing/exemplos/quintal-01-problema.md) | O pedido de campanha fica guardado até a causa aparecer. A perda está no cancelamento, e o problema cabe em uma frase, ainda provisória |
 | 2 | `trend-spotting` | [quintal-02-leitura-cultural.md](../skills/trend-spotting/exemplos/quintal-02-leitura-cultural.md) | A categoria só fala com quem come sozinho. Três tensões são testadas, uma passa |
-| 3 | `tension-mining` | [quintal-03-tensoes.md](../skills/tension-mining/exemplos/quintal-03-tensoes.md) | A base de cancelamentos e as entrevistas são mineradas. Sai um inventário com uma tensão decisiva, duas qualificadoras e quatro descartes |
+| 3 | `tension-mining` | [quintal-03-tensoes.md](../skills/tension-mining/exemplos/quintal-03-tensoes.md) | A base de cancelamentos e as entrevistas são lidas por inteiro. Sai uma tensão decisiva, duas de apoio, e o que poderia desmentir tudo |
 | 4 | `four-points` | [quintal-04-four-points.md](../skills/four-points/exemplos/quintal-04-four-points.md) | A tensão decisiva vira Four Points, passa em seis testes e ganha a narrativa "O cuidado senta à mesa" |
 
 ## Para repetir o caso

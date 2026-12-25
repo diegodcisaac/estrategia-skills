@@ -26,8 +26,8 @@ Estas skills aplicam métodos e conceitos de outras pessoas. Esta página diz o 
 ## Mineração de tensões
 
 **De quem é:** formulação deste pacote.
-**O que é formulação deste pacote:** os três modos da skill `tension-mining` (desenho, sondagem e mineração), a regra da aterrissagem, os dez movimentos, a hierarquia de evidência, a regra de segunda mão, a prontidão de flip e a bateria de seis testes.
-**O que vem de outros:** o vocabulário de chegada (Problem, Insight, Advantage, Strategy) é do Four Points, de Mark Pollard. Os pesos, a regra do teto e os mecanismos de flip são os mesmos da skill `four-points` deste pacote.
+**O que é formulação deste pacote:** os dois caminhos da skill `tension-mining` (ler o material e planejar a pesquisa), as dez perguntas para procurar tensões e a tabela que liga o tipo de prova ao peso.
+**O que vem de outros:** o vocabulário de chegada (Problem, Insight, Advantage, Strategy) é do Four Points, de Mark Pollard. Os pesos são os mesmos da skill `four-points` deste pacote.
 
 ## Clareza na definição do problema
 
