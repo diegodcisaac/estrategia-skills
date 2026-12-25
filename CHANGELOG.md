@@ -7,6 +7,11 @@
 - `problem-framing`: para quando a pessoa quer e entrega o resultado como provisório
 - `problem-framing`: cada passo da causa vem marcado como fato ou suposição
 - `problem-framing`: o campo `altura` do documento agora se chama `foco`, com os valores negócio, mercado e cultura
+- `trend-spotting` 0.3.0: novo caminho de resposta rápida para "vale entrar nessa trend?", com exemplo (pet shop)
+- `trend-spotting`: os cinco critérios e os três testes de armadilha viraram seis perguntas, porque se repetiam
+- `trend-spotting`: um retrato de hoje deixa de valer como prova de mudança
+- `trend-spotting`: saíram as faixas de adoção em porcentagem, que não tinham fonte
+- `trend-spotting`: `frameworks.md` agora é `roteiros-de-busca.md`
 - Exemplo da Quintal: a causa passa a constar como suposição, porque o motivo mais citado responde por 38% dos cancelamentos
 
 ## 0.2.0

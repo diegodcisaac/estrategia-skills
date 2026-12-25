@@ -43,7 +43,7 @@ Each skill works on its own. Together, each one reads the documents produced by 
 |---|---|---|
 | Starts from | The category and the culture, seen from outside | The project's material: interviews, data, reviews, reports |
 | Question | What contradiction do people live that the category ignores? Does the brand have a right to that territory? | Which tensions does this material support, and how much does each weigh in the decision? |
-| Output | Cultural tensions in the form "X, but Y", tested against five criteria and three traps | An inventory ordered by weight, with the evidence, the weight and the core word of each tension |
+| Output | Cultural tensions in the form "X, but Y", tested with six questions | An inventory ordered by weight, with the evidence, the weight and the core word of each tension |
 | Also does | Trend scanning (with the STEEP, PESTEL or TAPESTRY environment analysis frameworks) | A set of research prompts, when there is no material yet |
 
 Used together, the first feeds the second: a cultural tension enters the mining as a candidate and only gains decision weight when data shows it changing choices inside the category.
@@ -53,7 +53,7 @@ Used together, the first feeds the second: a cultural tension enters the mining 
 | Skill | What it is for | What you get |
 |---|---|---|
 | [`problem-framing`](skills/problem-framing/SKILL.md) | Finding out what the problem is before spending time and money on a solution. It asks one question at a time, goes from the request to the cause, and works for your own business or for client work | The problem in one sentence, what is fact, what is assumption, what changes first and the first step |
-| [`trend-spotting`](skills/trend-spotting/SKILL.md) | Reading the culture around the brand. In tension mode, it reaches contradictions in the form "X, but Y", with evidence. In scanning mode, it maps trends with STEEP, PESTEL or TAPESTRY | A cultural reading with approved and discarded tensions, or a trend report |
+| [`trend-spotting`](skills/trend-spotting/SKILL.md) | Understanding what is changing in people's lives and what it means for the brand. It tells you whether a trend is worth joining, reads the culture around a market, or builds a radar of changes | A suggestion with the reason, a contradiction people live with the proof, or three to five changes in order of priority |
 | [`tension-mining`](skills/tension-mining/SKILL.md) | Extracting tensions from raw material: research, transcripts, reviews, behavioral data. Ten mining moves, weight set by the best evidence, and six tests per tension. With no material, it designs the research | An inventory of tensions ordered by weight, facts unique to the brand found in the material, discards with reasons, or a set of research prompts |
 | [`four-points`](skills/four-points/SKILL.md) | Turning a tension into a strategic proposition with Mark Pollard's Four Points framework. It refuses to generate without evidence and runs six visible tests | An approved Four Points, discards with reasons, and a one-page strategy narrative |
 

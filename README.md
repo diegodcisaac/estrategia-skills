@@ -43,7 +43,7 @@ Cada skill funciona sozinha. Juntas, cada uma lê os documentos das anteriores. 
 |---|---|---|
 | Parte de | A categoria e a cultura, olhadas de fora | O material do projeto: entrevistas, dados, avaliações, relatórios |
 | Pergunta | Que contradição o público vive e a categoria ignora? A marca tem direito a esse território? | Que tensões este material sustenta, e quanto cada uma pesa na decisão? |
-| Entrega | Tensões culturais no formato "X, mas Y", testadas em cinco critérios e três armadilhas | Inventário em ordem de peso, com a evidência, o peso e a palavra central de cada tensão |
+| Entrega | Tensões culturais no formato "X, mas Y", testadas em seis perguntas | Inventário em ordem de peso, com a evidência, o peso e a palavra central de cada tensão |
 | Também faz | Varredura de tendências (com os roteiros de análise de ambiente STEEP, PESTEL ou TAPESTRY) | Roteiro de prompts de pesquisa, quando ainda não há material |
 
 Usadas juntas, a primeira alimenta a segunda: a tensão cultural entra na mineração como candidata e só ganha peso de decisão quando um dado mostra que ela muda escolha dentro da categoria.
@@ -53,7 +53,7 @@ Usadas juntas, a primeira alimenta a segunda: a tensão cultural entra na minera
 | Skill | Para que serve | Entrega |
 |---|---|---|
 | [`problem-framing`](skills/problem-framing/SKILL.md) | Descobrir qual é o problema antes de gastar tempo e dinheiro com a solução. Conversa uma pergunta por vez, vai do pedido até a causa e serve para o próprio negócio ou para trabalho de cliente | O problema em uma frase, o que é fato, o que é suposição, o que muda primeiro e o primeiro passo |
-| [`trend-spotting`](skills/trend-spotting/SKILL.md) | Ler a cultura ao redor da marca. No modo tensão, chega a contradições no formato "X, mas Y" com evidência. No modo varredura, mapeia tendências com STEEP, PESTEL ou TAPESTRY | Leitura cultural com tensões aprovadas e descartadas, ou relatório de tendências |
+| [`trend-spotting`](skills/trend-spotting/SKILL.md) | Entender o que está mudando na vida das pessoas e o que isso quer dizer para a marca. Responde se vale entrar em uma tendência, faz a leitura cultural de um mercado ou monta um radar de mudanças | Uma sugestão com o motivo, uma contradição do público com a prova, ou três a cinco mudanças em ordem de prioridade |
 | [`tension-mining`](skills/tension-mining/SKILL.md) | Extrair tensões de material bruto: pesquisas, transcrições, avaliações, dados de comportamento. Dez movimentos de mineração, peso pela melhor evidência e seis testes por tensão. Sem material, desenha a pesquisa | Inventário de tensões em ordem de peso, fatos exclusivos da marca achados no material, descartes com motivo, ou roteiro de prompts de pesquisa |
 | [`four-points`](skills/four-points/SKILL.md) | Transformar tensão em proposição estratégica no framework Four Points, de Mark Pollard. Recusa gerar sem evidência e roda seis testes visíveis | Four Points aprovado, descartes com motivo e narrativa da estratégia em uma página |
 
@@ -123,6 +123,7 @@ Fale normalmente. As skills entram quando o assunto pede:
 
 - "Minhas vendas caíram e não sei por quê. Me ajuda a entender?"
 - "Recebi este briefing e acho que está torto. Qual é o problema real aqui?"
+- "Vale a pena a minha marca entrar nessa trend?"
 - "Faça a leitura cultural desta categoria e me traga as tensões."
 - "Minere as tensões destas entrevistas e destes dados."
 - "Só tenho o problema. Que pesquisa eu preciso pedir?"
