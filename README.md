@@ -2,165 +2,103 @@
 
 # Estratégia Skills
 
-**Do briefing torto ao insight que só a sua marca assina, com a evidência à vista em cada etapa.**
-
-Quatro skills para agentes de IA (Claude Code, Claude e outros compatíveis com o formato [Agent Skills](https://agentskills.io)) feitas para quem trabalha com estratégia e planejamento de comunicação. Em português.
-
-Uma skill é uma pasta de instruções que o agente lê quando o assunto pede, e que ensina a ele um método de trabalho.
+**Pense a estratégia da sua marca com a IA, do problema até o que mostrar, uma etapa de cada vez.**
 
 [English version](README.en.md)
 
-## O que este pacote faz
+São quatro skills em português. Uma skill é um conjunto de instruções que ensina a IA a fazer um trabalho. Com estas, ela pergunta, lê o seu material, mostra a prova e diz o que ainda é palpite. As decisões ficam com você.
 
-É comum o pedido chegar com a solução já escolhida: "precisamos de uma campanha de awareness". Com estas skills, o agente faz o trabalho que vem antes da execução, nesta ordem:
+Servem para quem cuida do próprio negócio e para quem trabalha com marcas de outras pessoas.
 
-```
-  briefing ou demanda
-          │
-          ▼
-┌──────────────────┐   01-problema.md
-│ problem-framing  │   o problema em uma frase que pode ser provada errada
-└────────┬─────────┘
-         ▼
-┌──────────────────┐   02-leitura-cultural.md
-│ trend-spotting   │   o que a categoria repete e o que mudou na vida do público
-└────────┬─────────┘
-         ▼
-┌──────────────────┐   03-tensoes.md
-│ tension-mining   │   as tensões que a pesquisa sustenta, com evidência e peso
-└────────┬─────────┘
-         ▼
-┌──────────────────┐   04-four-points.md
-│ four-points      │   Problem, Insight, Advantage, Strategy e a narrativa
-└──────────────────┘
-```
+## Por onde começar
 
-Cada skill funciona sozinha. Juntas, cada uma lê os documentos das anteriores. A leitura cultural é a etapa que dá para pular: quando já existe pesquisa sobre o público, o trabalho vai do problema direto à `tension-mining`.
-
-### Duas skills falam de tensão. Qual usar?
-
-| | `trend-spotting` | `tension-mining` |
+| O que está acontecendo | O que pedir | Quem ajuda |
 |---|---|---|
-| Parte de | A categoria e a cultura, olhadas de fora | O material do projeto: entrevistas, dados, avaliações, relatórios |
-| Pergunta | Que contradição o público vive e a categoria ignora? A marca tem direito a esse território? | Que tensões este material sustenta, e quanto cada uma pesa na decisão? |
-| Entrega | Tensões culturais no formato "X, mas Y", testadas em cinco critérios e três armadilhas | Inventário em ordem de peso, com a evidência, o peso e a palavra central de cada tensão |
-| Também faz | Varredura de tendências (com os roteiros de análise de ambiente STEEP, PESTEL ou TAPESTRY) | Roteiro de prompts de pesquisa, quando ainda não há material |
+| Algo não vai bem, e você não sabe por quê | "Minhas vendas caíram. Me ajuda a entender?" | [`problem-framing`](skills/problem-framing/SKILL.md) |
+| Você quer saber o que está mudando na vida das pessoas | "Vale a pena a minha marca entrar nesta trend?" | [`trend-spotting`](skills/trend-spotting/SKILL.md) |
+| Você tem avaliações, entrevistas ou comentários parados | "O que estas avaliações dizem?" | [`tension-mining`](skills/tension-mining/SKILL.md) |
+| Você entendeu o cliente e não sabe o que fazer com isso | "O que a minha marca deveria mostrar?" | [`four-points`](skills/four-points/SKILL.md) |
 
-Usadas juntas, a primeira alimenta a segunda: a tensão cultural entra na mineração como candidata e só ganha peso de decisão quando um dado mostra que ela muda escolha dentro da categoria.
-
-## As skills
-
-| Skill | Para que serve | Entrega |
-|---|---|---|
-| [`problem-framing`](skills/problem-framing/SKILL.md) | Enquadrar o problema antes de qualquer execução. Classifica a demanda, desce até a causa, escreve a definição e só fecha quando ela passa em três testes | Documento de enquadramento com definição, objetivo priorizado, hipóteses e próximo passo |
-| [`trend-spotting`](skills/trend-spotting/SKILL.md) | Ler a cultura ao redor da marca. No modo tensão, chega a contradições no formato "X, mas Y" com evidência. No modo varredura, mapeia tendências com STEEP, PESTEL ou TAPESTRY | Leitura cultural com tensões aprovadas e descartadas, ou relatório de tendências |
-| [`tension-mining`](skills/tension-mining/SKILL.md) | Extrair tensões de material bruto: pesquisas, transcrições, avaliações, dados de comportamento. Dez movimentos de mineração, peso pela melhor evidência e seis testes por tensão. Sem material, desenha a pesquisa | Inventário de tensões em ordem de peso, fatos exclusivos da marca achados no material, descartes com motivo, ou roteiro de prompts de pesquisa |
-| [`four-points`](skills/four-points/SKILL.md) | Transformar tensão em proposição estratégica no framework Four Points, de Mark Pollard. Recusa gerar sem evidência e roda seis testes visíveis | Four Points aprovado, descartes com motivo e narrativa da estratégia em uma página |
+Cada uma funciona sozinha. Comece pela que parece com o seu momento.
 
 ## Veja funcionando
 
-O pacote traz um caso completo com uma marca fictícia, a **Quintal**, assinatura de refeições congeladas caseiras. O pedido que chega:
+A dona de um café leu as avaliações e descobriu que parte dos clientes tem vergonha de passar a tarde ali com um café só. Os cafés vizinhos têm limite de uma hora na mesa. O dela nunca teve, e ela nunca contou isso a ninguém. O caso é inventado.
 
-> "As assinaturas pararam de crescer. Precisamos de uma campanha de awareness com influenciadores de vida saudável para o primeiro trimestre."
+> **O problema:** Ocupar a mesa com um café só parece abuso.
+>
+> **A virada:** Mesa ocupada é o que dá vida a um café.
+>
+> **O que a marca tem:** Aqui, mesa ocupada nunca teve hora para acabar.
+>
+> **O que mostrar:** Quem ocupa a mesa faz parte do lugar.
 
-O que sai, quatro documentos depois:
-
-> **Problem:** Servir comida pronta parece deixar de cuidar.
-> **Insight:** Cuidar é escolher o que vai à mesa e estar nela, não ficar no fogão.
-> **Advantage:** A Quintal é o cuidado de catorze cozinheiras de bairro, com nome na etiqueta.
-> **Strategy:** Mostrar que servir Quintal é cuidar: a mesa de terça-feira, a família sentada e o nome de quem cozinhou na etiqueta.
-
-No caminho, a campanha de awareness sai do plano, porque os dados mostram que o problema está em quem cancela, e não em quem ainda não conhece a marca.
-
-Leia na ordem:
-
-1. [O briefing](exemplos/README.md)
-2. [Enquadramento do problema](skills/problem-framing/exemplos/quintal-01-problema.md)
-3. [Leitura cultural](skills/trend-spotting/exemplos/quintal-02-leitura-cultural.md)
-4. [Inventário de tensões](skills/tension-mining/exemplos/quintal-03-tensoes.md)
-5. [Four Points e narrativa](skills/four-points/exemplos/quintal-04-four-points.md)
-
-A Quintal não existe. Todos os números, falas e concorrentes do caso foram inventados.
+A IA também avisou o que pode dar errado, que é faltar mesa no horário cheio, e sugeriu um teste de duas semanas. Leia [a leitura das avaliações](skills/tension-mining/exemplos/cafe-avaliacoes.md) e [a conversa sobre a estratégia](skills/four-points/exemplos/cafe-estrategia.md).
 
 ## Instalação
 
-### Claude Code (recomendado)
+### No aplicativo Claude, sem terminal
 
-Dentro do Claude Code:
+1. Nesta página, clique em **Code**, depois em **Download ZIP**, e descompacte o arquivo.
+2. Abra a pasta `skills`. Escolha uma das quatro pastas que estão dentro dela e compacte.
+3. No Claude, abra **Plugins**, clique em **Add** e em **Upload plugin**, e envie o arquivo. Se o seu menu mostrar **Customize**, vá em Skills, clique em **+**, em **Create skill** e em **Upload a skill**.
+4. Repita com as outras que quiser usar.
+5. Abra uma conversa e conte o que está acontecendo.
+
+A execução de código precisa estar ligada nas configurações. Se o menu estiver diferente, veja a [ajuda oficial](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+### No Claude Code
 
 ```
 /plugin marketplace add diegodcisaac/estrategia-skills
 /plugin install estrategia@estrategia-skills
 ```
 
-Ou pelo terminal:
+### Em outros agentes, com terminal
 
 ```bash
-claude plugin marketplace add diegodcisaac/estrategia-skills
-claude plugin install estrategia@estrategia-skills
+npx skills add diegodcisaac/estrategia-skills -g
 ```
 
-### Qualquer agente compatível, com `npx skills`
+Precisa do [Node.js](https://nodejs.org) 22.20 ou mais novo. O `-g` instala para todos os seus projetos.
 
-```bash
-npx skills add diegodcisaac/estrategia-skills
-```
+## O que elas não fazem
 
-### Manual
+- **Não inventam prova.** Se falta uma fala, um número ou um comportamento, elas dizem o que falta.
+- **Não escrevem a campanha.** O pacote para em o que mostrar. Slogan, anúncio e post vêm depois.
+- **Não decidem por você.** Cada uma sugere o próximo passo e espera.
 
-Copie as pastas de `skills/` para a pasta de skills do seu agente. No Claude Code:
+Antes de enviar material de clientes, tire nomes, telefones e o que possa identificar alguém.
 
-```bash
-git clone https://github.com/diegodcisaac/estrategia-skills.git
-cp -R estrategia-skills/skills/* ~/.claude/skills/
-```
+## Para um trabalho completo
 
-No aplicativo Claude, compacte cada pasta de skill em um arquivo `.zip` (a pasta inteira, e não só os arquivos de dentro) e envie como skill personalizada. O caminho do menu muda conforme a versão: veja a [ajuda oficial](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+Em um projeto maior, as quatro podem trabalhar em sequência. Cada uma grava um documento, e a seguinte começa por ele.
 
-## Como usar
+| Etapa | Skill | Documento | O que sai |
+|---|---|---|---|
+| 1 | `problem-framing` | `01-problema.md` | O problema em uma frase, com o que é fato e o que é suposição |
+| 2 | `trend-spotting` | `02-leitura-cultural.md` | O que o mercado repete e o que mudou na vida das pessoas |
+| 3 | `tension-mining` | `03-tensoes.md` | O que o cliente quer e o que o segura, com a prova |
+| 4 | `four-points` | `04-four-points.md` | O que a marca pode mostrar, e a história em uma página |
 
-Fale normalmente. As skills entram quando o assunto pede:
+Se você já tem pesquisa sobre o cliente, pode pular a etapa 2. Mantenha os documentos na mesma pasta, com esses nomes.
 
-- "Recebi este briefing e acho que está torto. Qual é o problema real aqui?"
-- "Faça a leitura cultural desta categoria e me traga as tensões."
-- "Minere as tensões destas entrevistas e destes dados."
-- "Só tenho o problema. Que pesquisa eu preciso pedir?"
-- "Transforme estas tensões em um Four Points."
-- "Critique este Four Points que eu escrevi."
+Para ver o caminho inteiro, leia o [caso da Quintal](exemplos/README.md), uma marca inventada de refeições congeladas. Ela pede uma campanha com influenciadores e descobre que o problema está em quem cancela.
 
-No Claude Code, com o plugin instalado, também dá para chamar pelo nome: `/estrategia:problem-framing`, `/estrategia:trend-spotting`, `/estrategia:tension-mining`, `/estrategia:four-points`.
+## Só uma delas
 
-Para o trabalho em sequência, mantenha os documentos na mesma pasta com os nomes padrão (`01-problema.md`, `02-leitura-cultural.md`, `03-tensoes.md`, `04-four-points.md`). Cada skill procura os documentos das anteriores.
-
-## O que estas skills não fazem
-
-- **Não inventam evidência.** Sem dado, fala ou comportamento observado, a `four-points` recusa gerar e diz o que falta. A `tension-mining` não minera sem matéria-prima e rebaixa o peso de toda tensão que não tem dado de decisão. Sem ferramenta de busca, a `trend-spotting` trabalha com o material que você der e marca o resto como hipótese.
-- **Não escrevem campanha.** Nada de tagline, texto publicitário ou peça. O pacote para na estratégia.
-- **Não apressam a definição do problema.** A `problem-framing` atrasa a conversa de propósito e volta atrás se a definição estiver frouxa. Se o seu problema já está bem definido, ela avisa e para.
-- **Não substituem pesquisa.** Elas organizam e testam o raciocínio, e o resultado depende da qualidade do material que você entrega.
-- **Não executam a etapa seguinte sozinhas.** Cada uma sugere o próximo passo e espera você decidir.
-
-## Cada skill em repositório próprio
-
-Duas skills deste pacote também existem sozinhas, para quem quer só uma delas:
-
-- [`diegodcisaac/tension-mining`](https://github.com/diegodcisaac/tension-mining)
-- [`diegodcisaac/trend-spotting`](https://github.com/diegodcisaac/trend-spotting)
-
-O conteúdo é o mesmo. Este pacote é a fonte: os repositórios avulsos são cópias geradas a partir daqui, e correções entram por aqui.
+A [`tension-mining`](https://github.com/diegodcisaac/tension-mining) e a [`trend-spotting`](https://github.com/diegodcisaac/trend-spotting) também têm repositório próprio, com o mesmo conteúdo. Se você instalar o pacote, não precisa deles.
 
 ## Créditos
 
-Estas skills aplicam métodos de outras pessoas com formulação própria. Four Points é de Mark Pollard. O caso Sriracha, usado como referência na `four-points`, é de Natalie Brinkman. Os conceitos de estratégia cultural são de Douglas Holt, em parte com Douglas Cameron. A lista completa, com o que é de cada autor e o que é formulação deste pacote, está em [CREDITOS.md](CREDITOS.md).
+O Four Points é de Mark Pollard. O caso Sriracha, usado como referência, é de Natalie Brinkman. A estratégia cultural vem de Douglas Holt, em parte com Douglas Cameron. A lista completa, com o que é de cada um, está em [CREDITOS.md](CREDITOS.md).
 
-## Contribuições
-
-Correções e sugestões são bem-vindas. Veja [CONTRIBUTING.md](CONTRIBUTING.md). O histórico de versões está em [CHANGELOG.md](CHANGELOG.md).
+Correções e sugestões são bem-vindas. Veja [como contribuir](CONTRIBUTING.md) e o [histórico de versões](CHANGELOG.md).
 
 ## Autor
 
-Feito por [Diego Isaac](https://github.com/diegodcisaac), estrategista de comunicação. Estas skills saíram do uso diário no trabalho e foram reescritas para servir a qualquer pessoa da área.
+Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA.
 
 ## Licença
 
-[MIT](LICENSE). Use, adapte e distribua, mantendo o aviso de autoria.
+[MIT](LICENSE).

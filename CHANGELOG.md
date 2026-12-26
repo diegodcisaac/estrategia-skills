@@ -1,5 +1,30 @@
 # Histórico de versões
 
+## 0.3.0
+
+- Página do pacote reescrita: começa pela situação da pessoa, e a instalação pelo aplicativo vem primeiro
+
+- `problem-framing` 0.3.0: conversa em palavras comuns, com palpite em cada pergunta
+- `problem-framing`: atende quem cuida do próprio negócio, com exemplo novo (confeitaria)
+- `problem-framing`: para quando a pessoa quer e entrega o resultado como provisório
+- `problem-framing`: cada passo da causa vem marcado como fato ou suposição
+- `problem-framing`: o campo `altura` do documento agora se chama `foco`, com os valores negócio, mercado e cultura
+- `trend-spotting` 0.3.0: novo caminho de resposta rápida para "vale entrar nessa trend?", com exemplo (pet shop)
+- `trend-spotting`: os cinco critérios e os três testes de armadilha viraram seis perguntas, porque se repetiam
+- `trend-spotting`: um retrato de hoje deixa de valer como prova de mudança
+- `trend-spotting`: saíram as faixas de adoção em porcentagem, que não tinham fonte
+- `trend-spotting`: `frameworks.md` agora é `roteiros-de-busca.md`
+- `tension-mining` 0.3.0: começa pelo material que a pessoa já tem, com exemplo novo (avaliações de um café)
+- `tension-mining`: resumo na conversa, com a prova e o que pode desmentir. O documento só é feito quando ajuda
+- `tension-mining`: a sondagem virou um passo do planejamento da pesquisa, e a prontidão de flip saiu, porque a `four-points` já faz esse teste
+- `tension-mining`: detalhes foram para `onde-procurar.md` e `planejar-pesquisa.md`
+- `four-points` 0.3.0: conversa em palavras comuns, mostra opções de virada e a pessoa escolhe, com exemplo novo (café)
+- `four-points`: começa com uma coisa real que o cliente disse ou fez. Com pouca prova, a estratégia sai como provisória
+- `four-points`: o resultado traz o que pode dar errado e um teste pequeno. A história em uma página e o documento são feitos quando ajudam
+- `four-points`: a avaliação começa pelo que funciona e considera o motivo de quem discorda
+- `four-points`: `antipadroes.md` agora é `erros-comuns.md`, e o caso Sriracha ganhou versão em português
+- Exemplo da Quintal: a causa passa a constar como suposição, porque o motivo mais citado responde por 38% dos cancelamentos
+
 ## 0.2.0
 
 - Nova skill `tension-mining`: mineração de tensões em material bruto, com dez movimentos, hierarquia de evidência, bateria de seis testes e modo de desenho de pesquisa

@@ -5,21 +5,21 @@
     "url": "https://github.com/diegodcisaac"
   },
   "metadata": {
-    "description": "Skills de estratégia de comunicação em português: do problema ao insight.",
-    "version": "0.2.0"
+    "description": "Skills em português para pensar a estratégia da sua marca com a IA, do problema até o que mostrar.",
+    "version": "0.3.0"
   },
   "plugins": [
     {
       "name": "estrategia",
       "source": "./",
-      "description": "Quatro skills que trabalham em sequência: problem-framing (enquadrar o problema), trend-spotting (ler a cultura e as tendências), tension-mining (minerar as tensões da pesquisa) e four-points (escrever o insight).",
-      "version": "0.2.0",
+      "description": "Quatro skills que funcionam sozinhas ou em sequência: problem-framing (entender o problema), trend-spotting (ver o que está mudando), tension-mining (ler o que os clientes dizem) e four-points (decidir o que a marca deve mostrar).",
+      "version": "0.3.0",
       "author": {
         "name": "Diego Isaac"
       },
       "license": "MIT",
       "category": "productivity",
-      "keywords": ["estrategia", "planejamento", "comunicacao", "insight", "tensao", "four-points"]
+      "keywords": ["estrategia", "planejamento", "marca", "marketing", "insight", "tensao", "four-points"]
     }
   ]
 }

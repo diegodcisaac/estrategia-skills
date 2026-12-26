@@ -1,144 +1,109 @@
-# Modelo do documento de enquadramento
+# Modelo do documento
 
-Use esta estrutura, nesta ordem. Ajuste a profundidade à versão (curta ou completa). O arquivo é markdown simples e abre em qualquer editor.
+Use quando o resultado for guardado ou enviado a alguém. A versão curta tem as partes 1 a 6. As partes 7 a 9 entram quando houver conteúdo para elas. Não preencha uma parte só para ela existir.
 
 ## Cabeçalho
 
 ```yaml
 ---
 tipo: enquadramento-de-problema
-cliente: <nome, "interno" ou "n/a">
+cliente: <nome, "próprio negócio" ou "interno">
 projeto: <nome do projeto, se houver>
 data: <AAAA-MM-DD>
-status: <rascunho | validado>
-versao: <curta | completa>
-modo: <dialogo | guia-de-descoberta>
-altura: <cliente | categoria | cultura>
-classificacao: <demanda | sintoma | hipotese | decisao | tensao | ansiedade>
-proximo_passo: <nome da skill, ação ou "pausa">
+status: <provisorio | confirmado>
+foco: <negocio | mercado | cultura>
+proximo_passo: <ação, nome da skill ou "pausa">
 ---
 ```
 
-## Corpo
+`confirmado` quer dizer que a causa tem prova, e não só que a pessoa concordou.
 
-### 1. Demanda original
+## Partes
 
-Citação literal do que a pessoa trouxe, sem edição, em bloco de citação. Fixa o ponto de partida para comparar, depois, o que foi pedido com o que foi feito.
+### 1. O pedido
 
-### 2. Classificação
+O que a pessoa trouxe, com as palavras dela, em bloco de citação.
 
-Uma frase com a categoria e uma com o motivo. Separe o que é fato observado do que é opinião de quem trouxe a demanda.
+### 2. O que é fato e o que é opinião
 
-> Classificação: **sintoma**. O cliente observou queda de 30% na retenção e não tem hipótese de causa.
+Duas listas curtas. Todo número vem com a origem e o período.
 
-### 3. Cadeia causal
+### 3. Por que isso acontece
 
-```
-1. Sintoma observado: [...]
-2. Por quê? [...]
-3. Por quê? [...]
-4. Por quê? [...]
-5. Por quê? [...]
-
-**Ponto de parada:** [restrição estrutural | humana | cultural]
-**Justificativa:** [uma frase]
-```
-
-Na versão curta, dois ou três níveis bastam.
-
-### 4. Definição do problema
+A sequência de porquês, com cada passo marcado:
 
 ```
-**Problema:** [uma frase].
+1. O que se vê: [...] (fato)
+2. Por quê? [...] (fato)
+3. Por quê? [...] (suposição)
+
+Paramos aqui porque: [dá para mexer nisto | não dá para mudar, e é preciso levar em conta]
+Outra explicação possível: [...]
 ```
 
-Se passar de 25 palavras, está cobrindo coisa demais. Reescreva.
-
-### 5. Como saberíamos que está errada
-
-Uma ou duas frases. Critério específico, observável e testável.
-
-### 6. Altura
-
-Uma palavra (cliente, categoria ou cultura) e uma frase de justificativa. Se houver mais de uma altura, diga qual é foco e qual é contexto.
-
-### 7. Causa ou sintoma
-
-Uma frase com a resposta ao teste: "se a solução funcionar, o problema volta em doze meses?". Se a decisão foi tratar o sintoma de propósito, registre aqui a causa conhecida e o prazo de volta.
-
-### 8. Cliente e estratégia
-
-**O cliente quer:** [uma frase]
-
-**A estratégia aponta:** [uma frase]
-
-**Quem prevalece e por quê:**
-- Prevalece: [cliente | estratégia]
-- Motivo: [uma ou duas frases]
-- Tipo de motivo: [evidência | mandato | risco | política | outro]
-
-Se coincidem, registre: "objetivos coincidem".
-
-### 9. Objetivo priorizado
+### 4. O problema
 
 ```
-**Primário:** [um objetivo]
-**Secundários** (subordinados ao primário):
-- [secundário 1]
-- [secundário 2]
-
-**Fica de fora:** [o que se deixa de lado de propósito]
+**Problema:** [uma frase, com quem, o que acontece e por quê]
+**O que mostraria que está errado:** [um fato que dá para conferir]
+**Foco:** [negócio, mercado ou cultura], com [contexto, se houver]
 ```
 
-### 10. Hipóteses
+### 5. O que muda primeiro
 
 ```
-- Hipótese (confiança alta): [...]. Como validar: [...].
-- Hipótese (confiança média): [...]. Como validar: [...].
-- Hipótese (confiança baixa): [...]. Como validar: [...].
+**Objetivo principal:** [um]
+**Fica para depois:** [o que saiu, e por quê]
 ```
 
-Sem hipóteses pendentes, registre: "a definição não depende de hipótese não validada".
+Meta com número só entra se a pessoa der. Diga quem a definiu.
 
-### 11. O problema como motor
+### 6. Primeiro passo
 
-Cinco respostas de uma ou duas linhas:
+Uma ação e o motivo, em uma frase. Ver `proximo-passo.md`.
 
-```
-**Problema humano:** [...]
-**Quem sente, e quando:** [...]
-**Drama:** [...]
-**Empatia:** [...]
-**Posse:** [...]
-```
-
-### 12. Próximo passo
+### 7. O que falta conferir
 
 ```
-**Próxima ação:** [skill, ação ou pausa]
-**Justificativa:** [uma frase]
+- Suposição: [...]. Como conferir: [...].
 ```
 
-Ver `proximo-passo.md`.
+Comece pela que mais mudaria a frase do problema.
 
-### 13. Notas da sessão (versão completa, opcional)
+### 8. A pessoa por trás
 
-Pontos de atrito na conversa, onde a pessoa resistiu e por quê, concessões políticas que merecem acompanhamento, dúvidas em aberto.
+```
+**Quem vive isso, e quando:** [...]
+**O que está em jogo para ela:** [...]
+**O que a marca pode dizer sobre isso:** [...]
+```
 
-## No modo guia de descoberta
+Marque o que é suposição.
 
-As seções 3 a 9 ficam como **preliminares** e o documento ganha, antes do próximo passo, a seção:
+### 9. O pedido e o que o problema mostra
 
-### Perguntas para o cliente
+Só quando houver diferença entre os dois:
 
-Agrupadas por tema. Para cada pergunta:
+```
+**Foi pedido:** [...]
+**O problema mostra:** [...]
+**Quem decide, e o que decidiu:** [... ou "ainda não conversado"]
+```
+
+## Quando a resposta está com outra pessoa
+
+As partes 3 a 5 ficam provisórias. Antes do primeiro passo, entra a lista de perguntas, com sete no máximo:
 
 ```
 **Pergunta:** [...]
-**Dado que apoia:** [dado e fonte, se houver]
-**Por que importa:** [o que muda na definição conforme a resposta]
+**Por que importa:** [o que muda conforme a resposta]
+**O que já sabemos:** [dado e fonte, se houver]
 ```
+
+## Quando não há um problema a descobrir
+
+Se a decisão já foi tomada, ou se o pedido não tem um fato por trás, registre em poucas linhas o que foi pedido e o que há a fazer. Isso evita repetir a conversa.
 
 ## Nome do arquivo
 
-Padrão do pacote: `01-problema.md` na pasta do projeto. Fora de um projeto: `problema-<assunto>-<AAAA-MM-DD>.md`.
+`01-problema.md` na pasta do projeto. Sem pasta: `problema-<assunto>-<AAAA-MM-DD>.md`.

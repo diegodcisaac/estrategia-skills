@@ -1,7 +1,7 @@
 {
   "name": "estrategia",
-  "description": "Quatro skills de estratégia de comunicação que trabalham em sequência: enquadrar o problema, ler a cultura, minerar as tensões da pesquisa e escrever o insight em Four Points.",
-  "version": "0.2.0",
+  "description": "Pense a estratégia da sua marca com a IA: entenda o problema, veja o que está mudando, leia o que os clientes dizem e decida o que mostrar.",
+  "version": "0.3.0",
   "author": {
     "name": "Diego Isaac",
     "url": "https://github.com/diegodcisaac"
@@ -9,5 +9,5 @@
   "homepage": "https://github.com/diegodcisaac/estrategia-skills",
   "repository": "https://github.com/diegodcisaac/estrategia-skills",
   "license": "MIT",
-  "keywords": ["estrategia", "planejamento", "comunicacao", "insight", "four-points", "strategy", "planning"]
+  "keywords": ["estrategia", "planejamento", "marca", "marketing", "insight", "four-points", "strategy", "planning"]
 }

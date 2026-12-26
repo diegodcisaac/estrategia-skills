@@ -3,119 +3,96 @@ tipo: enquadramento-de-problema
 cliente: Quintal (marca fictícia)
 projeto: retomada das assinaturas
 data: 2026-01-12
-status: validado
-versao: completa
-modo: dialogo
-altura: cliente
-classificacao: demanda
+status: provisorio
+foco: negocio
 proximo_passo: trend-spotting (modo tensão cultural)
 ---
 
 > **Exemplo de saída da skill `problem-framing`.** A Quintal não existe. Marca, números, falas e fontes deste documento foram inventados para mostrar o formato. O briefing de partida está em [`exemplos/README.md`](../../../exemplos/README.md).
 
-# Enquadramento do problema: Quintal
+# O problema da Quintal
 
-## 1. Demanda original
+## 1. O pedido
 
 > "As assinaturas pararam de crescer. Precisamos de uma campanha de awareness com influenciadores de vida saudável para o primeiro trimestre."
 >
 > Diretora de marketing da Quintal, por e-mail
 
-## 2. Classificação
+O pedido já traz a solução: uma campanha para mais gente conhecer a marca. Ela fica guardada até a causa aparecer.
 
-Classificação: **demanda** do cliente. A solução já vem dentro do pedido (campanha, awareness, influenciadores), e esse é o sinal mais forte de demanda: pediu-se uma coisa, e pode não ser dela que a marca precisa.
+## 2. O que é fato e o que é opinião
 
-- **Fato observado:** a base está parada em 4.200 assinantes há três trimestres.
-- **Opinião de quem trouxe a demanda:** falta gente conhecendo a marca, e influenciadores de vida saudável resolvem.
+**Fato**, com dados da própria Quintal:
 
-O pedido de campanha é uma hipótese de solução. Ele fica guardado até a causa estar clara. O que segue para a próxima fase é o fato observado.
+- A base está parada em 4.200 assinantes há três trimestres.
+- Entram cerca de 600 assinantes por mês, e esse número não caiu.
+- 61% do público que a marca quer alcançar já a conhece.
+- 46% de quem assina cancela até o terceiro mês.
 
-## 3. Cadeia causal
+**Opinião de quem pediu:**
+
+- Falta gente conhecendo a marca.
+- Influenciadores de vida saudável resolvem.
+
+## 3. Por que isso acontece
 
 ```
-1. Sintoma observado: a base de assinantes não cresce há três trimestres.
-2. Por quê? Entram cerca de 600 assinantes novos por mês e sai quase o mesmo número.
-   A entrada está saudável. O problema está na saída.
-3. Por quê? 46% de quem assina cancela até o terceiro mês.
-4. Por quê? O motivo mais citado no cancelamento é "quero voltar a cozinhar" (38%).
-   Preço aparece em 21% e sabor em 9%.
-5. Por quê? Quem usa a Quintal no jantar da família cancela duas vezes mais do que quem
-   usa no almoço do trabalho. Nas entrevistas de saída, o jantar aparece ligado a culpa:
-   "Eu tiro da embalagem antes de minha sogra chegar."
+1. O que se vê: a base de assinantes não cresce há três trimestres. (fato)
+2. Por quê? Entra gente todo mês e sai quase o mesmo número. (fato)
+3. Por quê? 46% de quem assina cancela até o terceiro mês. (fato)
+4. Por quê? O motivo mais citado é "quero voltar a cozinhar", com 38%.
+   Preço tem 21% e sabor, 9%. (fato)
+5. Por quê? Servir comida pronta no jantar da família traz culpa. (suposição)
+   O que sustenta: quem usa a Quintal no jantar de família cancela duas vezes
+   mais do que quem usa no almoço do trabalho. Em 12 entrevistas de saída,
+   apareceram falas como "Eu tiro da embalagem antes de minha sogra chegar".
 
-Ponto de parada: restrição cultural.
-Justificativa: a ideia de que cuidar da família é cozinhar para ela não é algo que a
-Quintal consiga mudar no produto. É o terreno em que a marca vai ter de trabalhar.
+Paramos aqui porque: a ideia de que cuidar é cozinhar não muda com um ajuste
+no produto. A marca precisa levar isso em conta.
+Outra explicação possível: "voltar a cozinhar" é um jeito educado de dizer
+"ficou caro".
 ```
 
-Dado que derruba a hipótese do cliente: o conhecimento de marca no público-alvo é de 61%, e a entrada de novos assinantes não caiu. Mais gente conhecendo a marca levaria mais gente para a mesma porta de saída.
+Com mais gente conhecendo a marca, mais gente entraria e quase metade sairia do mesmo jeito.
 
-## 4. Definição do problema
+## 4. O problema
 
 **Problema:** Assinantes da Quintal cancelam até o terceiro mês porque servir comida congelada faz quem cuida da casa sentir que parou de cuidar.
 
-## 5. Como saberíamos que está errada
+**O que mostraria que está errado:** novas entrevistas em que "voltar a cozinhar" queira dizer "ficou caro". Ou uma base completa em que quem cita esse motivo não use mais o produto no jantar de família do que os outros.
 
-A definição cai se, na base de cancelamentos, quem cancela com o motivo "quero voltar a cozinhar" não usar o produto no jantar de família mais do que quem fica. Cai também se novas entrevistas de saída mostrarem que "voltar a cozinhar" é só um jeito educado de dizer "ficou caro".
+**Foco:** negócio, porque o que precisa mudar é o cancelamento nesta empresa. O contexto é cultural: servir comida pronta em casa ainda é visto como cuidar menos.
 
-## 6. Altura
+A frase segue como provisória. Os números mostram onde está a perda. Que a culpa seja a causa principal ainda é a melhor explicação, e não uma prova: o motivo mais citado responde por 38% dos cancelamentos.
 
-**Cliente**, com a cultura como contexto.
+## 5. O que muda primeiro
 
-- **Foco:** o cancelamento dos assinantes desta empresa, que é o que o trabalho precisa mudar e o que o cliente contratou.
-- **Contexto:** a causa passa por um significado cultural, o de que servir comida pronta em casa é cuidar menos. A Quintal não muda esse significado sozinha. Ela precisa entendê-lo para agir sobre o próprio cancelamento, e essa leitura é o trabalho da próxima etapa.
+**Objetivo principal:** reduzir o cancelamento até o terceiro mês de 46% para 30% em dois trimestres. A meta foi definida pela diretora de marketing.
 
-## 7. Causa ou sintoma
+**Fica para depois:** a campanha com influenciadores. A decisão é revista quando o cancelamento chegar a 30%.
 
-Se a campanha de awareness funcionar, o problema volta em doze meses? Volta, e maior: mais assinantes entrando, mesma proporção saindo. A definição acima trata a causa.
+## 6. Primeiro passo
 
-## 8. Cliente e estratégia
+Fazer a leitura cultural da categoria com a `trend-spotting`, no modo tensão cultural. Falta saber o que o mercado diz sobre comida pronta e o que pesa para quem serve o jantar. As conferências da parte 7 correm junto.
 
-**O cliente quer:** uma campanha de awareness com influenciadores de vida saudável no primeiro trimestre.
+## 7. O que falta conferir
 
-**A estratégia aponta:** reduzir o cancelamento até o terceiro mês, trabalhando o significado de servir Quintal no jantar.
+- Suposição: a culpa no jantar de família é a causa principal do cancelamento. Como conferir: cruzar motivo e ocasião de uso em toda a base, e não só nas 12 entrevistas.
+- Suposição: "voltar a cozinhar" não esconde preço. Como conferir: a pesquisa de cancelamento só deixa marcar um motivo. Permitir dois e perguntar qual pesou mais.
+- Suposição: a culpa vem do julgamento de outras pessoas da casa. Como conferir: dez entrevistas de saída que perguntem quem mais estava à mesa.
 
-**Quem prevalece e por quê:**
-- Prevalece: estratégia
-- Motivo: os dados da própria Quintal mostram que a entrada está saudável e a perda está na saída. A diretora de marketing viu a cadeia causal e concordou em rever o pedido.
-- Tipo de motivo: evidência
+## 8. A pessoa por trás
 
-## 9. Objetivo priorizado
+**Quem vive isso, e quando:** a pessoa que resolve o jantar da família, em dia de semana, na hora de pôr a comida na mesa diante dos outros.
 
-**Primário:** reduzir o cancelamento até o terceiro mês de 46% para 30% em dois trimestres.
+**O que está em jogo para ela:** assinou para ter mais tempo com a família, e o tempo ganho veio com culpa. A fala da sogra sustenta isso. Falta saber quantas pessoas sentem o mesmo.
 
-**Secundários** (subordinados ao primário):
-- Aumentar a participação do jantar de família no uso de quem permanece
-- Manter a entrada de novos assinantes no nível atual
+**O que a marca pode dizer sobre isso:** a comida é feita por 14 cozinheiras de bairro, com o nome de cada uma na embalagem. Se isso alivia a culpa ainda é suposição.
 
-**Fica de fora:** a campanha de awareness com influenciadores de vida saudável. A decisão é revista quando o cancelamento chegar a 30%.
+## 9. O pedido e o que o problema mostra
 
-## 10. Hipóteses
+**Foi pedido:** uma campanha para mais gente conhecer a marca, no primeiro trimestre.
 
-- Hipótese (confiança alta): a culpa no jantar de família é a causa principal do cancelamento precoce. Como validar: cruzar motivo de cancelamento com ocasião de uso em toda a base, e não só na amostra de entrevistas.
-- Hipótese (confiança média): a culpa vem do julgamento de outras pessoas da casa e da família, mais do que do julgamento próprio. Como validar: dez entrevistas de saída com roteiro sobre quem mais estava à mesa.
-- Hipótese (confiança baixa): a embalagem agrava a culpa, porque tem cara de comida industrial. Como validar: teste com assinantes novos recebendo a embalagem atual e uma alternativa.
+**O problema mostra:** a perda está em quem sai, e não em quem falta chegar.
 
-## 11. O problema como motor
-
-**Problema humano:** quem cuida da casa sente que, ao servir comida pronta, deixou de cuidar.
-
-**Quem sente, e quando:** a pessoa que decide o jantar da família, em dia de semana, na hora de pôr a comida na mesa na frente dos outros.
-
-**Drama:** ela assinou para ter tempo com a família e cancela porque o tempo ganho veio com culpa.
-
-**Empatia:** quase todo mundo já escondeu um atalho doméstico de alguém cuja opinião importa.
-
-**Posse:** a Quintal pode falar disso porque a comida dela é feita por cozinheiras de bairro, uma a uma. Isso é hipótese de território, a confirmar na próxima etapa.
-
-## 12. Próximo passo
-
-**Próxima ação:** `trend-spotting`, no modo tensão cultural.
-
-**Justificativa:** o problema parou numa restrição cultural, e falta saber o que a categoria vem dizendo sobre comida pronta e que contradição o público vive, com evidência, antes de pensar em insight.
-
-## 13. Notas da sessão
-
-- A diretora de marketing resistiu na terceira pergunta ("mas a concorrência está investindo em influenciador"). O dado de 61% de conhecimento de marca destravou a conversa.
-- A verba do primeiro trimestre já estava aprovada para awareness. A mudança de objetivo precisa ser levada à diretoria com a cadeia causal em uma página.
-- Dúvida em aberto: a pesquisa de cancelamento permite marcar só um motivo. "Quero voltar a cozinhar" pode estar escondendo preço em parte dos casos. Está coberto pelo critério da seção 5.
+**Quem decide, e o que decidiu:** a diretora de marketing viu a sequência da parte 3 e concordou em rever o pedido. A verba do trimestre já estava aprovada para a campanha, e a mudança ainda precisa passar pela diretoria.
