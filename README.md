@@ -1,4 +1,7 @@
-![estrategia-skills](assets/banner.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Estratégia Skills e a frase: Quatro skills que levam a marca do problema até o que ela deve mostrar. À direita, a ursa Chocolat em cena">
+</picture>
 
 # Estratégia Skills
 
@@ -72,6 +75,8 @@ Antes de enviar material de clientes, tire nomes, telefones e o que possa identi
 
 ## Para um trabalho completo
 
+![Chocolat atravessa quatro pedras ligadas por um fio vermelho](assets/chocolat-cena.jpg)
+
 Em um projeto maior, as quatro podem trabalhar em sequência. Cada uma grava um documento, e a seguinte começa por ele.
 
 | Etapa | Skill | Documento | O que sai |
@@ -97,7 +102,9 @@ Correções e sugestões são bem-vindas. Veja [como contribuir](CONTRIBUTING.md
 
 ## Autor
 
-Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA.
+<img src="assets/chocolat.png" align="right" width="120" alt="Chocolat, uma ursa marrom com uma pequena flor branca junto à orelha">
+
+Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA, com a ajuda da Chocolat, a assistente pessoal de IA que aparece nas imagens desta página.
 
 ## Licença
 

@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-dark.jpg">
+  <img src="assets/banner-en.jpg" alt="Banner. On the left, the name Estratégia Skills and the line: Four skills that take a brand from the problem to what it should show. On the right, Chocolat the bear at work">
+</picture>
+
 # Estratégia Skills
 
 **Think through your brand strategy with AI, from the problem to what to show, one step at a time.**
@@ -7,6 +12,8 @@
 > **Language note.** The skills and their examples are written in Brazilian Portuguese.
 
 ## What it does
+
+![Chocolat crosses four stones joined by a red thread](assets/chocolat-cena.jpg)
 
 A skill is a set of instructions that teaches an AI how to do a job. With these four, it asks questions, reads your material, shows the proof and says what is still a guess. The decisions stay with you.
 
@@ -46,4 +53,4 @@ In the Claude app, compress each folder inside `skills` that you want to use and
 
 Four Points is by Mark Pollard. The Sriracha case is by Natalie Brinkman. The cultural strategy concepts are by Douglas Holt, partly with Douglas Cameron. Details in [CREDITOS.md](CREDITOS.md) (in Portuguese). Fixes and suggestions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI. [MIT](LICENSE).
+Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI, with the help of Chocolat, the personal AI assistant you see in the pictures. [MIT](LICENSE).
