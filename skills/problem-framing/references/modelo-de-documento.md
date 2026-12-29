@@ -16,7 +16,7 @@ proximo_passo: <ação, nome da skill ou "pausa">
 ---
 ```
 
-`confirmado` quer dizer que a causa tem prova, e não só que a pessoa concordou.
+`confirmado` indica que a causa tem evidência. A concordância da pessoa não basta.
 
 ## Partes
 

@@ -1,6 +1,6 @@
 # Quatro casos que parecem certos
 
-Cada um passaria em uma leitura rápida. Os exemplos e os números são inventados.
+Cada um passaria em uma leitura rápida. Os exemplos e os números são fictícios.
 
 ## 1. A virada que não virou
 
@@ -42,7 +42,7 @@ Cada um passaria em uma leitura rápida. Os exemplos e os números são inventad
 - **Advantage:** Nosso hotel tem energia própria e reúso de água desde a inauguração.
 - **Strategy:** Mostrar que as máquinas vieram antes dos selos.
 
-**O que acontece:** as quatro frases se ligam e o fato é da marca. Só que, na pesquisa deste projeto inventado, 80 de 100 hóspedes dizem considerar sustentabilidade e 10 contam que escolheram o hotel por isso. Falha no teste 6 como ideia central.
+**O que acontece:** as quatro frases se ligam e o fato é da marca. Só que, na pesquisa deste projeto fictício, 80 de 100 hóspedes dizem considerar sustentabilidade e 10 contam que escolheram o hotel por isso. Falha no teste 6 como ideia central.
 
 **Por que é o mais perigoso:** as frases estão boas, e por isso ninguém volta para conferir a prova. O erro está lá no passo 1, na escolha do assunto.
 

@@ -1,18 +1,18 @@
 # Exemplo completo: Quintal
 
-Um caso do início ao fim, para mostrar o que cada skill entrega e como uma alimenta a outra.
+O caso percorre as quatro etapas e mostra o que cada skill entrega e como cada documento alimenta o seguinte.
 
-**A Quintal não existe.** Marca, concorrentes, números, falas e fontes foram inventados. Qualquer semelhança com empresa real é coincidência.
+**A Quintal é uma marca fictícia.** Marca, concorrentes, números, falas e fontes foram inventados. Qualquer semelhança com empresa real é coincidência.
 
 ## O briefing
 
 **Marca:** Quintal, assinatura de refeições congeladas caseiras, com entrega semanal em capitais do Sudeste.
 
-**O pedido, como chegou:**
+**O pedido original:**
 
 > "As assinaturas pararam de crescer. Precisamos de uma campanha de awareness com influenciadores de vida saudável para o primeiro trimestre."
 
-**O que veio junto com o pedido:**
+**Os dados enviados com o pedido:**
 
 | Dado | Valor |
 |---|---|
@@ -27,14 +27,14 @@ Um caso do início ao fim, para mostrar o que cada skill entrega e como uma alim
 
 ## Os quatro documentos
 
-| Etapa | Skill | Documento | O que acontece |
+| Etapa | Skill | Documento | Resultado |
 |---|---|---|---|
-| 1 | `problem-framing` | [quintal-01-problema.md](../skills/problem-framing/exemplos/quintal-01-problema.md) | O pedido de campanha fica guardado até a causa aparecer. A perda está no cancelamento, e o problema cabe em uma frase, ainda provisória |
-| 2 | `trend-spotting` | [quintal-02-leitura-cultural.md](../skills/trend-spotting/exemplos/quintal-02-leitura-cultural.md) | A categoria só fala com quem come sozinho. Três tensões são testadas, uma passa |
-| 3 | `tension-mining` | [quintal-03-tensoes.md](../skills/tension-mining/exemplos/quintal-03-tensoes.md) | A base de cancelamentos e as entrevistas são lidas por inteiro. Sai uma tensão decisiva, duas de apoio, e o que poderia desmentir tudo |
-| 4 | `four-points` | [quintal-04-four-points.md](../skills/four-points/exemplos/quintal-04-four-points.md) | A tensão com a melhor prova vira estratégia, passa em seis testes e ganha a história "O cuidado senta à mesa" |
+| 1 | `problem-framing` | [quintal-01-problema.md](../skills/problem-framing/exemplos/quintal-01-problema.md) | O pedido de campanha aguarda a definição da causa. A perda está nos cancelamentos, e o problema é formulado em uma frase, ainda provisória |
+| 2 | `trend-spotting` | [quintal-02-leitura-cultural.md](../skills/trend-spotting/exemplos/quintal-02-leitura-cultural.md) | A categoria se dirige apenas a quem come sozinho. Três tensões são testadas, e uma é aprovada |
+| 3 | `tension-mining` | [quintal-03-tensoes.md](../skills/tension-mining/exemplos/quintal-03-tensoes.md) | A base de cancelamentos e as entrevistas são lidas por inteiro. O resultado é uma tensão decisiva, duas de apoio e a indicação do que poderia refutá-las |
+| 4 | `four-points` | [quintal-04-four-points.md](../skills/four-points/exemplos/quintal-04-four-points.md) | A tensão com a melhor evidência dá origem à estratégia, que é aprovada em seis testes e recebe a narrativa "O cuidado senta à mesa" |
 
-## Para repetir o caso
+## Como reproduzir o caso
 
 Crie uma pasta vazia, cole o briefing acima em um arquivo `briefing.md` e peça ao agente:
 
@@ -43,4 +43,4 @@ Crie uma pasta vazia, cole o briefing acima em um arquivo `briefing.md` e peça 
 3. "Minere as tensões deste material." A skill grava `03-tensoes.md`.
 4. "Transforme a tensão principal em estratégia e grave o documento, com a história em uma página." A skill grava `04-four-points.md`.
 
-O resultado não sai idêntico ao exemplo, e não deveria. O que se repete é o caminho: perguntar, mostrar a prova e dizer o que ainda é suposição. Como os concorrentes são inventados, a leitura da categoria na etapa 2 depende do que você informar.
+O resultado não será idêntico ao exemplo. O que se repete é o método: perguntar, apresentar a evidência e identificar o que ainda é suposição. Como os concorrentes são inventados, a leitura da categoria na etapa 2 depende do que você informar.

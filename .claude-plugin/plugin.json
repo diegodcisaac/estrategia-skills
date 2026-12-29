@@ -1,7 +1,7 @@
 {
   "name": "estrategia",
-  "description": "Pense a estratégia da sua marca com a IA: entenda o problema, veja o que está mudando, leia o que os clientes dizem e decida o que mostrar.",
-  "version": "0.3.0",
+  "description": "Conduza a estratégia da marca em quatro etapas: definição do problema, leitura cultural, tensões do público e proposição.",
+  "version": "0.3.1",
   "author": {
     "name": "Diego Isaac",
     "url": "https://github.com/diegodcisaac"

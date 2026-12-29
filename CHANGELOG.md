@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 0.3.1
+
+- Revisão de linguagem na documentação e nas instruções das skills. O método e os critérios não mudaram.
+
 ## 0.3.0
 
 - Página do pacote reescrita: começa pela situação da pessoa, e a instalação pelo aplicativo vem primeiro

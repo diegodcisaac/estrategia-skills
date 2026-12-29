@@ -1,13 +1,13 @@
 # Créditos
 
-Estas skills aplicam métodos e conceitos de outras pessoas. Esta página diz o que é de quem. Os métodos estão descritos com palavras próprias, e a recomendação é sempre ler a fonte. Há uma única citação literal de terceiro, identificada abaixo: os Four Points do caso Sriracha.
+Estas skills aplicam métodos e conceitos de outras pessoas. Esta página registra a autoria de cada ideia e método. Os métodos estão descritos com palavras próprias, e recomendamos a leitura das fontes. Há uma única citação literal de terceiro, identificada abaixo: os Four Points do caso Sriracha.
 
 ## Four Points
 
 **De quem é:** Mark Pollard.
 **O que é dele:** o framework de quatro campos (Problem, Insight, Advantage, Strategy) para resumir uma estratégia.
 **Onde ler:** *Strategy Is Your Words* (2020), [markpollard.net](https://www.markpollard.net) e a comunidade [Sweathead](https://www.sweathead.com).
-**O que é formulação deste pacote:** o mínimo de prova para começar, os três jeitos de virar o problema, a tabela de peso (decisiva, qualificadora, pista), os seis testes, a regra "mostrar que", a avaliação de um Four Points pronto e a história em uma página. Se alguma dessas regras contradisser o autor, vale o autor.
+**O que é formulação deste pacote:** o mínimo de evidência para começar, as três formas de inverter o problema, a tabela de peso (decisiva, qualificadora, pista), os seis testes, a regra "mostrar que", a avaliação de um Four Points pronto e a história em uma página. Se alguma dessas regras contradisser o autor, prevalece o autor.
 
 ## Caso Sriracha
 
@@ -26,7 +26,7 @@ Estas skills aplicam métodos e conceitos de outras pessoas. Esta página diz o 
 ## Mineração de tensões
 
 **De quem é:** formulação deste pacote.
-**O que é formulação deste pacote:** os dois caminhos da skill `tension-mining` (ler o material e planejar a pesquisa), as dez perguntas para procurar tensões e a tabela que liga o tipo de prova ao peso.
+**O que é formulação deste pacote:** os dois caminhos da skill `tension-mining` (ler o material e planejar a pesquisa), as dez perguntas para procurar tensões e a tabela que relaciona o tipo de evidência ao peso.
 **O que vem de outros:** o vocabulário de chegada (Problem, Insight, Advantage, Strategy) é do Four Points, de Mark Pollard. Os pesos são os mesmos da skill `four-points` deste pacote.
 
 ## Clareza na definição do problema
@@ -34,7 +34,7 @@ Estas skills aplicam métodos e conceitos de outras pessoas. Esta página diz o 
 **De quem é:** Shane Parrish.
 **O que é dele:** a ideia de separar a conversa que define o problema da conversa que o resolve, a de que a definição cabe a quem responde pelo resultado, e a pergunta sobre a solução resistir ao tempo, para distinguir causa de sintoma.
 **Onde ler:** *Clear Thinking* (2023), [fs.blog/clear](https://fs.blog/clear/).
-**O que é formulação deste pacote:** as cinco etapas da skill `problem-framing`, os seis tipos de pedido, as conferências sobre o que derrubaria a frase e de quem é o problema, o prazo de um ano na conferência de causa e o modelo de documento.
+**O que é formulação deste pacote:** as cinco etapas da skill `problem-framing`, os seis tipos de pedido, as verificações sobre o que refutaria a frase e de quem é o problema, o prazo de um ano na verificação de causa e o modelo de documento.
 
 ## Cinco porquês
 
@@ -42,7 +42,7 @@ Técnica de análise de causa associada ao Sistema Toyota de Produção e a Taii
 
 ## Problema humano antes do problema de negócio
 
-Procurar o problema humano por trás do problema de negócio é o primeiro dos quatro pontos de Mark Pollard. A etapa 5 da skill `problem-framing` e o passo 2 da skill `four-points` seguem esse espírito, com perguntas e testes próprios.
+Procurar o problema humano por trás do problema de negócio é o primeiro dos quatro pontos de Mark Pollard. A etapa 5 da skill `problem-framing` e o passo 2 da skill `four-points` seguem esse princípio, com perguntas e testes próprios.
 
 ## Frameworks de macroambiente
 
@@ -53,6 +53,6 @@ Procurar o problema humano por trás do problema de negócio é o primeiro dos q
 
 O formato das skills segue a especificação [Agent Skills](https://agentskills.io). A organização do repositório foi inspirada em repositórios públicos de skills, em especial [anthropics/skills](https://github.com/anthropics/skills) e [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills).
 
-## Viu algo errado?
+## Correções
 
-Se você é autor de um dos métodos citados, ou conhece a fonte melhor do que esta página, abra uma issue. Crédito errado é erro, e será corrigido.
+Se você é autor de um dos métodos citados ou identificou um erro de atribuição, abra uma issue.

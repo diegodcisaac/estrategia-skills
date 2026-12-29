@@ -2,22 +2,22 @@
 
 Correções e sugestões são bem-vindas, em português ou em inglês.
 
-## O que ajuda mais
+## Contribuições prioritárias
 
-- **Erro de crédito ou de fonte.** Método atribuído à pessoa errada, link quebrado, descrição que distorce o original. Tem prioridade sobre todo o resto.
-- **Instrução que o agente entende mal.** Conte o que você pediu, o que a skill fez e o que você esperava.
-- **Trecho confuso.** Jargão sem explicação, frase que precisa ser lida duas vezes.
+- **Erro de crédito ou de fonte.** Método atribuído à pessoa errada, link quebrado ou descrição que distorce o original. É a prioridade máxima.
+- **Instrução mal interpretada pelo agente.** Informe o pedido, o que a skill fez e o resultado esperado.
+- **Trecho confuso.** Jargão sem explicação ou frase que exige releitura.
 
-Abra uma issue descrevendo o caso. Para mudança pequena, um pull request direto resolve.
+Abra uma issue com a descrição do caso. Mudanças pequenas podem ir direto em um pull request.
 
 ## Regras para pull requests
 
-1. **Nada de dado real.** Exemplos usam marca fictícia e números inventados, com aviso no topo. Nenhum nome de cliente, de projeto ou de pessoa.
-2. **Método de terceiro leva crédito e link.** Descreva com suas palavras. Não copie texto de livro, artigo ou curso. Atualize o [CREDITOS.md](CREDITOS.md).
+1. **Dados fictícios.** Os exemplos usam marca e números fictícios, com aviso no topo. Não inclua nomes de clientes, projetos ou pessoas.
+2. **Crédito e link para métodos de terceiros.** Descreva com as suas palavras, sem copiar textos de livros, artigos ou cursos. Atualize o [CREDITOS.md](CREDITOS.md).
 3. **Uma skill, uma pasta.** `skills/<nome>/SKILL.md`, com `references/` para o detalhe e `exemplos/` para a saída de exemplo. O `name` do cabeçalho é igual ao nome da pasta.
-4. **SKILL.md curto.** Menos de 500 linhas. O que for detalhe vai para `references/`.
-5. **Linguagem simples.** Frases diretas, sem emoji, sigla com o nome completo na primeira vez.
-6. **Rode a validação antes de enviar:**
+4. **SKILL.md curto.** O limite é de 500 linhas. Os detalhes ficam em `references/`.
+5. **Linguagem direta e precisa.** Use frases curtas, termos da área definidos na primeira ocorrência e siglas por extenso na primeira menção. Não use emojis.
+6. **Validação antes do envio:**
 
 ```bash
 bash scripts/validar.sh
@@ -25,7 +25,7 @@ bash scripts/validar.sh
 
 ## Novas skills
 
-Este pacote cobre o caminho do problema ao insight. Proposta de skill nova é bem-vinda quando continua esse caminho. Abra uma issue antes de escrever, para combinar o recorte.
+Este pacote cobre o percurso do problema ao insight. Propostas de novas skills são bem-vindas quando dão continuidade a esse percurso. Abra uma issue antes de escrever, para definir o escopo.
 
 ## Licença
 

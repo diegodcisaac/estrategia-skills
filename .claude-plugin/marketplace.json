@@ -5,15 +5,15 @@
     "url": "https://github.com/diegodcisaac"
   },
   "metadata": {
-    "description": "Skills em português para pensar a estratégia da sua marca com a IA, do problema até o que mostrar.",
-    "version": "0.3.0"
+    "description": "Skills em português para conduzir a estratégia da marca com a IA, da definição do problema à proposição.",
+    "version": "0.3.1"
   },
   "plugins": [
     {
       "name": "estrategia",
       "source": "./",
-      "description": "Quatro skills que funcionam sozinhas ou em sequência: problem-framing (entender o problema), trend-spotting (ver o que está mudando), tension-mining (ler o que os clientes dizem) e four-points (decidir o que a marca deve mostrar).",
-      "version": "0.3.0",
+      "description": "Quatro skills que funcionam de forma independente ou em sequência: problem-framing (definição do problema), trend-spotting (tendências e mudanças culturais), tension-mining (tensões do público) e four-points (estratégia da marca).",
+      "version": "0.3.1",
       "author": {
         "name": "Diego Isaac"
       },

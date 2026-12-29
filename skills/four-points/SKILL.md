@@ -14,12 +14,12 @@ description: >-
 license: MIT
 metadata:
   author: Diego Isaac
-  version: 0.3.0
+  version: 0.3.1
 ---
 
 # Four Points
 
-Ajude a pessoa a sair de "entendi o que o meu cliente vive" e chegar a "sei o que a minha marca precisa mostrar". Vocês pensam juntos: você propõe e testa, ela conhece o negócio e escolhe.
+Ajude a pessoa a transformar o que o cliente vive em uma definição do que a marca precisa mostrar. Você propõe e testa. Ela conhece o negócio e escolhe.
 
 ## As quatro frases
 
@@ -42,14 +42,14 @@ Os nomes ficam em inglês no documento porque são do framework de Mark Pollard.
 
 Se houver documentos das etapas anteriores (`01-problema.md`, `02-leitura-cultural.md`, `03-tensoes.md`), leia antes.
 
-**O mínimo para criar é uma coisa real:** uma fala, um comportamento ou um número. O que a dona do negócio viu acontecer no balcão vale. Se não houver nada, não escreva as quatro frases. Diga que elas seriam só um palpite bonito e dê três perguntas para fazer a clientes nesta semana. Se quiser mais do que isso, a `tension-mining` planeja a pesquisa, e a `problem-framing` ajuda quando o problema ainda está confuso.
+**O mínimo para criar é uma coisa real:** uma fala, um comportamento ou um número. Uma cena que a dona do negócio presenciou é válida. Se não houver nada, não escreva as quatro frases. Diga que elas seriam apenas uma hipótese sem apoio e dê três perguntas para fazer a clientes nesta semana. Se quiser mais do que isso, a `tension-mining` planeja a pesquisa, e a `problem-framing` ajuda quando o problema ainda está confuso.
 
 ## Como trabalhar
 
 - **Uma pergunta por vez,** e só o que o material não responde. Traga um palpite junto.
 - **Separe fato de suposição.** Se a prova for pouca, a estratégia sai como provisória.
 - **Não invente** fala, número nem qualidade da marca.
-- **Mostre as frases cedo.** É mais fácil a pessoa reagir a uma frase do que responder a uma pergunta abstrata.
+- **Mostre as frases cedo.** Reagir a uma frase é mais fácil do que responder a uma pergunta abstrata.
 - **Use palavras comuns.** Os nomes técnicos são para você e para o documento.
 
 ## Criar
@@ -192,4 +192,4 @@ O Four Points é de **Mark Pollard**, apresentado no livro *Strategy Is Your Wor
 
 O caso Sriracha é de **Natalie Brinkman**, citado no original, com crédito.
 
-São formulação desta skill, e não do autor: o mínimo de prova para começar, os três jeitos de virar, a tabela de peso, os seis testes, o "mostrar que" e a história em uma página. Se alguma dessas regras contradisser o autor, vale o autor.
+São formulação desta skill e não devem ser atribuídos ao autor: o mínimo de prova para começar, as três formas de virada, a tabela de peso, os seis testes, o "mostrar que" e a história em uma página. Se alguma dessas regras contradisser o autor, prevalece o autor.

@@ -18,7 +18,7 @@ proximo_passo: trend-spotting (modo tensão cultural)
 >
 > Diretora de marketing da Quintal, por e-mail
 
-O pedido já traz a solução: uma campanha para mais gente conhecer a marca. Ela fica guardada até a causa aparecer.
+O pedido já traz a solução: uma campanha para ampliar o conhecimento da marca. Ela aguarda a identificação da causa.
 
 ## 2. O que é fato e o que é opinião
 
@@ -53,7 +53,7 @@ Outra explicação possível: "voltar a cozinhar" é um jeito educado de dizer
 "ficou caro".
 ```
 
-Com mais gente conhecendo a marca, mais gente entraria e quase metade sairia do mesmo jeito.
+Com mais pessoas conhecendo a marca, mais pessoas entrariam, e quase metade sairia da mesma forma.
 
 ## 4. O problema
 
@@ -63,7 +63,7 @@ Com mais gente conhecendo a marca, mais gente entraria e quase metade sairia do 
 
 **Foco:** negócio, porque o que precisa mudar é o cancelamento nesta empresa. O contexto é cultural: servir comida pronta em casa ainda é visto como cuidar menos.
 
-A frase segue como provisória. Os números mostram onde está a perda. Que a culpa seja a causa principal ainda é a melhor explicação, e não uma prova: o motivo mais citado responde por 38% dos cancelamentos.
+A frase segue como provisória. Os números mostram onde está a perda. A culpa como causa principal é a melhor explicação disponível, mas não está comprovada: o motivo mais citado responde por 38% dos cancelamentos.
 
 ## 5. O que muda primeiro
 
@@ -77,7 +77,7 @@ Fazer a leitura cultural da categoria com a `trend-spotting`, no modo tensão cu
 
 ## 7. O que falta conferir
 
-- Suposição: a culpa no jantar de família é a causa principal do cancelamento. Como conferir: cruzar motivo e ocasião de uso em toda a base, e não só nas 12 entrevistas.
+- Suposição: a culpa no jantar de família é a causa principal do cancelamento. Como conferir: cruzar motivo e ocasião de uso em toda a base, além das 12 entrevistas.
 - Suposição: "voltar a cozinhar" não esconde preço. Como conferir: a pesquisa de cancelamento só deixa marcar um motivo. Permitir dois e perguntar qual pesou mais.
 - Suposição: a culpa vem do julgamento de outras pessoas da casa. Como conferir: dez entrevistas de saída que perguntem quem mais estava à mesa.
 
@@ -91,8 +91,8 @@ Fazer a leitura cultural da categoria com a `trend-spotting`, no modo tensão cu
 
 ## 9. O pedido e o que o problema mostra
 
-**Foi pedido:** uma campanha para mais gente conhecer a marca, no primeiro trimestre.
+**Foi pedido:** uma campanha para ampliar o conhecimento da marca, no primeiro trimestre.
 
-**O problema mostra:** a perda está em quem sai, e não em quem falta chegar.
+**O problema mostra:** a perda está em quem sai, e não na falta de novos assinantes.
 
 **Quem decide, e o que decidiu:** a diretora de marketing viu a sequência da parte 3 e concordou em rever o pedido. A verba do trimestre já estava aprovada para a campanha, e a mudança ainda precisa passar pela diretoria.

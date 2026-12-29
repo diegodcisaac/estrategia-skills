@@ -14,12 +14,12 @@ description: >-
 license: MIT
 metadata:
   author: Diego Isaac
-  version: 0.3.0
+  version: 0.3.1
 ---
 
 # Problem Framing
 
-Ajude a pessoa a entender qual é o problema antes de escolher a solução. Trabalhe ao lado dela: organize o que ela conta, mostre o que está sem prova e proponha explicações que ela possa corrigir. A decisão é dela.
+Ajude a pessoa a definir o problema antes de escolher a solução. Organize o que ela relata, aponte o que não tem evidência e proponha explicações que ela possa corrigir. A decisão é dela.
 
 ## Como conversar
 
@@ -55,7 +55,7 @@ Separe o que aconteceu do que alguém acha que aconteceu. Depois veja o que cheg
 | Um pedido com a solução dentro | "Preciso de uma campanha", "preciso de mais seguidores" | Guarde a solução e procure o fato que levou até ela |
 | Um sinal | "As vendas caíram" | Procure a causa |
 | Um palpite | "Acho que é o preço" | Procure o que confirma e o que derruba |
-| Uma decisão já tomada | "Vamos trocar a marca, falta fazer" | Diga que há um trabalho a fazer, e não um problema a descobrir. Ofereça ajuda com o próximo passo |
+| Uma decisão já tomada | "Vamos trocar a marca, falta fazer" | Diga que há um trabalho a executar, sem problema a descobrir. Ofereça ajuda com o próximo passo |
 | Uma mudança no mundo | "Ninguém mais compra assim" | Veja como ela aparece neste negócio |
 | Pressa sem problema claro | "Precisamos fazer alguma coisa" | Pergunte o que aconteceria se nada fosse feito |
 
@@ -87,7 +87,7 @@ Se a frase não passar, diga em qual ponto e volte à causa. Se faltar um dado q
 - **O que precisa mudar primeiro.** Um objetivo principal. Se houver número, use o da pessoa. Não invente meta.
 - **O que fica para depois.** Escreva o que foi deixado de fora e por quê.
 
-Quando houver cliente ou chefe, compare o que foi pedido com o que o problema mostra. Se forem diferentes, registre a diferença e quem decide. Não conte como acordo o que ainda não foi conversado.
+Quando houver cliente ou chefe, compare o que foi pedido com o que o problema mostra. Se forem diferentes, registre a diferença e quem decide. Não registre como acordo o que ainda não foi discutido.
 
 ### 5. Achar a pessoa por trás
 
@@ -135,7 +135,7 @@ Se o documento for para quem não participou da conversa, escreva sem os termos 
 - A frase é uma só, e alguém de fora do marketing entende?
 - Está claro o que a derrubaria?
 - Tudo o que é suposição está marcado?
-- Há um objetivo principal, e não dois?
+- Há um único objetivo principal?
 - O que ficou de fora está escrito?
 
 ## Com as outras skills do pacote
