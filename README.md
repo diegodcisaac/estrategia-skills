@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
-  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Estratégia Skills e a frase: Quatro skills que levam a marca do problema até o que ela deve mostrar. À direita, a ursa Chocolat em cena">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Estratégia Skills e a frase: Quatro skills para conduzir a estratégia da marca, do problema à proposição. À direita, a ursa Chocolat em cena">
 </picture>
 
 # Estratégia Skills
